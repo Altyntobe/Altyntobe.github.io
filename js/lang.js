@@ -7,7 +7,7 @@ const T = {
  "nw2": {"kk": "Сұрақ-жауап жүйелері бойынша үш мақала ҚР ККСОН журналдарында жарияланды.", "en": "Three articles on question-answering systems published in KKSON-recommended journals.", "ru": "Три статьи по вопросно-ответным системам опубликованы в журналах, рекомендованных ККСОН."},
  "nw3": {"kk": "7 бағдарлама мен деректер базасы авторлық құқықпен тіркелді (3-еуі студенттермен бірге).", "en": "7 programs and databases registered with copyright certificates (3 of them with students).", "ru": "Зарегистрированы 7 авторских свидетельств на программы и базы данных (3 — совместно со студентами)."},
  "nw4": {"kk": "Hybrid Span-QA мақаласы IEEE Access журналында (WoS Q2, Scopus Q1) жарияланды.", "en": "Hybrid Span-QA paper published in IEEE Access (WoS Q2, Scopus Q1).", "ru": "Статья о Hybrid Span-QA опубликована в IEEE Access (WoS Q2, Scopus Q1)."},
- "sb_name": {"kk": "Ергеш Манас Жантуғанұлы", "en": "Manas Yergesh", "ru": "Ергеш Манас Жантуганович"},
+ "sb_name": {"kk": "Ергеш Манас Жантуғанұлы", "en": "Manas Yergesh", "ru": "Ергеш Манас Жантуғанұлы"},
  "sb_role": {"kk": "PhD, информатика · аға оқытушы", "en": "PhD in Computer Science · Senior Lecturer", "ru": "PhD, информатика · старший преподаватель"},
  "sb_f1": {"kk": "PhD, Л.Н. Гумилев атындағы ЕҰУ (2026)", "en": "PhD, L.N. Gumilyov ENU (2026)", "ru": "PhD, ЕНУ им. Л.Н. Гумилева (2026)"},
  "sb_f2": {"kk": "Халықаралық Астана университеті", "en": "Astana International University", "ru": "Международный университет Астана"},
@@ -484,5 +484,6 @@ function setLang(lang) {
   localStorage.setItem('lang', lang);
 }
 document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-setLang(localStorage.getItem('lang') || 'kk');
+const qp = new URLSearchParams(location.search).get('lang');
+setLang(['kk','en','ru'].includes(qp) ? qp : (localStorage.getItem('lang') || 'kk'));
 const y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
