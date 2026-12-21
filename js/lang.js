@@ -11,7 +11,7 @@ const T = {
  "sb_role": {"kk": "PhD, информатика · аға оқытушы", "en": "PhD in Computer Science · Senior Lecturer", "ru": "PhD, информатика · старший преподаватель"},
  "sb_f1": {"kk": "PhD, Л.Н. Гумилев атындағы ЕҰУ (2026)", "en": "PhD, L.N. Gumilyov ENU (2026)", "ru": "PhD, ЕНУ им. Л.Н. Гумилева (2026)"},
  "sb_f2": {"kk": "Халықаралық Астана университеті", "en": "Astana International University", "ru": "Международный университет Астана"},
- "sb_f3": {"kk": "Қ. Құлажанов атындағы ҚазТБУ", "en": "K. Kulazhanov KazUTB", "ru": "КазУТБ им. К. Кулажанова"},
+ "sb_f3": {"kk": "Қ. Құлажанов атындағы ҚазТБУ, аға оқытушы", "en": "K. Kulazhanov KazUTB, Senior Lecturer", "ru": "КазУТБ им. К. Кулажанова, старший преподаватель"},
  "sb_f4": {"kk": "16 мақала · 7 авторлық куәлік", "en": "16 publications · 7 copyright certificates", "ru": "16 публикаций · 7 авторских свидетельств"},
  "sb_f5": {"kk": "Астана, Қазақстан", "en": "Astana, Kazakhstan", "ru": "Астана, Казахстан"},
  "sb_cv": {"kk": "Толық резюме", "en": "Full CV", "ru": "Полное резюме"},
