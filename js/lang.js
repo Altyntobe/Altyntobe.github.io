@@ -1,11 +1,11 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "in1": {"kk": "Universitas Andalas. EQUITY бағдарламасы бойынша тәжірибе алмасу (Enhancing Quality Education for International University Recognition). Сертификат бар.", "en": "Universitas Andalas. Experience exchange under the EQUITY programme (Enhancing Quality Education for International University Recognition). Certificate received.", "ru": "Universitas Andalas. Обмен опытом по программе EQUITY (Enhancing Quality Education for International University Recognition). Получен сертификат."},
+ "h_intl": {"kk": "Халықаралық тағылымдамалар мен тәжірибе алмасу", "en": "International internships and exchanges", "ru": "Международные стажировки и обмен опытом"},
  "n_intl": {"kk": "Тағылымдамалар", "en": "Internships", "ru": "Стажировки"},
- "h_intl": {"kk": "Халықаралық тағылымдамалар", "en": "International internships", "ru": "Международные стажировки"},
  "intl_sub": {"kk": "Шетелдегі университеттер мен ғылыми орталықтарда өткен тағылымдамалар.", "en": "Internships at universities and research centres abroad.", "ru": "Стажировки в зарубежных университетах и научных центрах."},
  "in1t": {"kk": "Индонезия, Паданг", "en": "Indonesia, Padang", "ru": "Индонезия, Паданг"},
- "in1": {"kk": "Universitas Andalas. EQUITY халықаралық алмасу бағдарламасы (Enhancing Quality Education for International University Recognition). Сертификат бар.", "en": "Universitas Andalas. EQUITY international exchange programme (Enhancing Quality Education for International University Recognition). Certificate received.", "ru": "Universitas Andalas. Международная программа обмена EQUITY (Enhancing Quality Education for International University Recognition). Получен сертификат."},
  "in2t": {"kk": "Үндістан", "en": "India", "ru": "Индия"},
  "in2": {"kk": "Халықаралық ғылыми тағылымдама.", "en": "International research internship.", "ru": "Международная научная стажировка."},
  "in3t": {"kk": "Түркия", "en": "Türkiye", "ru": "Турция"},
