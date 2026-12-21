@@ -1,21 +1,23 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "in2t": {"kk": "Үндістан, Нью-Дели", "en": "India, New Delhi", "ru": "Индия, Нью-Дели"},
+ "in2": {"kk": "C-DAC (Centre for Development of Advanced Computing). «Augmented & Virtual Reality» бағдарламасы.", "en": "C-DAC (Centre for Development of Advanced Computing). Augmented & Virtual Reality programme.", "ru": "C-DAC (Centre for Development of Advanced Computing). Программа «Augmented & Virtual Reality»."},
  "in3t": {"kk": "Түркия, Стамбул", "en": "Türkiye, Istanbul", "ru": "Турция, Стамбул"},
- "in3": {"kk": "Стамбул университеті. PhD докторантураның шетелдік ғылыми тағылымдамасы.", "en": "Istanbul University. Foreign research internship during PhD studies.", "ru": "Стамбульский университет. Зарубежная научная стажировка в рамках PhD-докторантуры."},
- "in1": {"kk": "Universitas Andalas. EQUITY бағдарламасы бойынша тәжірибе алмасу (Enhancing Quality Education for International University Recognition). Сертификат бар.", "en": "Universitas Andalas. Experience exchange under the EQUITY programme (Enhancing Quality Education for International University Recognition). Certificate received.", "ru": "Universitas Andalas. Обмен опытом по программе EQUITY (Enhancing Quality Education for International University Recognition). Получен сертификат."},
+ "in3": {"kk": "Стамбул университеті (Istanbul University). Біліктілікті арттыру.", "en": "Istanbul University. Professional development programme.", "ru": "Стамбульский университет (Istanbul University). Повышение квалификации."},
+ "in1t": {"kk": "Индонезия, Паданг", "en": "Indonesia, Padang", "ru": "Индонезия, Паданг"},
+ "in1": {"kk": "Universitas Andalas. EQUITY бағдарламасы бойынша тәжірибе алмасу (Student Exchange). Сертификат бар.", "en": "Universitas Andalas. Experience exchange under the EQUITY programme (Student Exchange). Certificate received.", "ru": "Universitas Andalas. Обмен опытом по программе EQUITY (Student Exchange). Получен сертификат."},
+ "in5t": {"kk": "Ресей, Томск", "en": "Russia, Tomsk", "ru": "Россия, Томск"},
+ "in5": {"kk": "Томск мемлекеттік басқару жүйелері және радиоэлектроника университеті (ТУСУР). «Routing and Switching Essentials» курсы.", "en": "Tomsk State University of Control Systems and Radioelectronics (TUSUR). Routing and Switching Essentials course.", "ru": "Томский государственный университет систем управления и радиоэлектроники (ТУСУР). Курс «Основы маршрутизации и коммутации (Routing and Switching Essentials)»."},
+ "in4t": {"kk": "Ресей, Мәскеу", "en": "Russia, Moscow", "ru": "Россия, Москва"},
+ "in4": {"kk": "«Модульдік оқыту жүйесін дамыту халықаралық орталығы» АНО. «Еңбек дағдылары модульдері» негізінде модульдік бағдарламалар әзірлеу.", "en": "International Centre for the Development of Modular Training (ANO). Designing modular programmes based on “Modules of Employable Skills”.", "ru": "АНО «Международный центр развития модульной системы обучения». «Разработка модульных программ на базе “Модули трудовых навыков”»."},
+ "in6t": {"kk": "Түркия, Стамбул", "en": "Türkiye, Istanbul", "ru": "Турция, Стамбул"},
+ "in6": {"kk": "Стамбул техникалық университеті. Ғылыми тағылымдама.", "en": "Istanbul Technical University. Research internship.", "ru": "Стамбульский технический университет. Научная стажировка."},
+ "w3": {"kk": "Инженер-бағдарламашы — №2 арнайы мектеп (2021 жылдан)", "en": "Software engineer — Special School No. 2 (since 2021)", "ru": "Инженер-программист — специальная школа №2 (с 2021 года)"},
  "h_intl": {"kk": "Халықаралық тағылымдамалар мен тәжірибе алмасу", "en": "International internships and exchanges", "ru": "Международные стажировки и обмен опытом"},
  "n_intl": {"kk": "Тағылымдамалар", "en": "Internships", "ru": "Стажировки"},
  "intl_sub": {"kk": "Шетелдегі университеттер мен ғылыми орталықтарда өткен тағылымдамалар.", "en": "Internships at universities and research centres abroad.", "ru": "Стажировки в зарубежных университетах и научных центрах."},
- "in1t": {"kk": "Индонезия, Паданг", "en": "Indonesia, Padang", "ru": "Индонезия, Паданг"},
- "in2t": {"kk": "Үндістан", "en": "India", "ru": "Индия"},
- "in2": {"kk": "Халықаралық ғылыми тағылымдама.", "en": "International research internship.", "ru": "Международная научная стажировка."},
- "in4t": {"kk": "Ресей, Мәскеу", "en": "Russia, Moscow", "ru": "Россия, Москва"},
- "in4": {"kk": "Ғылыми тағылымдама.", "en": "Research internship.", "ru": "Научная стажировка."},
- "in5t": {"kk": "Ресей, Томск", "en": "Russia, Tomsk", "ru": "Россия, Томск"},
- "in5": {"kk": "Ғылыми тағылымдама.", "en": "Research internship.", "ru": "Научная стажировка."},
  "extra": {"kk": "Қосымша", "en": "Additional", "ru": "Дополнительно"},
- "w3": {"kk": "№2 арнайы мектеп", "en": "Special School No. 2", "ru": "Специальная школа №2"},
  "sb_f6": {"kk": "Қосымша: №2 арнайы мектеп", "en": "Additional: Special School No. 2", "ru": "Дополнительно: специальная школа №2"},
  "n_news": {"kk": "Жаңалықтар", "en": "News", "ru": "Новости"},
  "h_news": {"kk": "Жаңалықтар", "en": "News", "ru": "Новости"},
@@ -156,9 +158,9 @@ const T = {
   "ru": "Сейчас"
  },
  "w2": {
-  "kk": "PhD, ассистент-профессор, «Ақпараттық технологиялар» кафедрасы — Қ. Құлажанов атындағы ҚазТБУ",
-  "en": "PhD, Assistant Professor, Department of Information Technology — K. Kulazhanov Kazakh University of Technology and Business",
-  "ru": "PhD, ассистент-профессор, кафедра «Информационные технологии» — КазУТБ им. К. Кулажанова"
+  "kk": "PhD, ассистент-профессор, «Ақпараттық технологиялар» кафедрасы — Қ. Құлажанов атындағы ҚазТБУ (2016 жылдан)",
+  "en": "PhD, Assistant Professor, Department of Information Technology — K. Kulazhanov Kazakh University of Technology and Business (since 2016)",
+  "ru": "PhD, ассистент-профессор, кафедра «Информационные технологии» — КазУТБ им. К. Кулажанова (с 2016 года)"
  },
  "c_onto": {
   "kk": "Онтология",
