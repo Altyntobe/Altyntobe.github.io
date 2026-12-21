@@ -1,6 +1,8 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "in3t": {"kk": "Түркия, Стамбул", "en": "Türkiye, Istanbul", "ru": "Турция, Стамбул"},
+ "in3": {"kk": "Стамбул университеті. PhD докторантураның шетелдік ғылыми тағылымдамасы.", "en": "Istanbul University. Foreign research internship during PhD studies.", "ru": "Стамбульский университет. Зарубежная научная стажировка в рамках PhD-докторантуры."},
  "in1": {"kk": "Universitas Andalas. EQUITY бағдарламасы бойынша тәжірибе алмасу (Enhancing Quality Education for International University Recognition). Сертификат бар.", "en": "Universitas Andalas. Experience exchange under the EQUITY programme (Enhancing Quality Education for International University Recognition). Certificate received.", "ru": "Universitas Andalas. Обмен опытом по программе EQUITY (Enhancing Quality Education for International University Recognition). Получен сертификат."},
  "h_intl": {"kk": "Халықаралық тағылымдамалар мен тәжірибе алмасу", "en": "International internships and exchanges", "ru": "Международные стажировки и обмен опытом"},
  "n_intl": {"kk": "Тағылымдамалар", "en": "Internships", "ru": "Стажировки"},
@@ -8,8 +10,6 @@ const T = {
  "in1t": {"kk": "Индонезия, Паданг", "en": "Indonesia, Padang", "ru": "Индонезия, Паданг"},
  "in2t": {"kk": "Үндістан", "en": "India", "ru": "Индия"},
  "in2": {"kk": "Халықаралық ғылыми тағылымдама.", "en": "International research internship.", "ru": "Международная научная стажировка."},
- "in3t": {"kk": "Түркия", "en": "Türkiye", "ru": "Турция"},
- "in3": {"kk": "Халықаралық ғылыми тағылымдама.", "en": "International research internship.", "ru": "Международная научная стажировка."},
  "in4t": {"kk": "Ресей, Мәскеу", "en": "Russia, Moscow", "ru": "Россия, Москва"},
  "in4": {"kk": "Ғылыми тағылымдама.", "en": "Research internship.", "ru": "Научная стажировка."},
  "in5t": {"kk": "Ресей, Томск", "en": "Russia, Tomsk", "ru": "Россия, Томск"},
