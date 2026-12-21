@@ -1,6 +1,19 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "n_intl": {"kk": "Тағылымдамалар", "en": "Internships", "ru": "Стажировки"},
+ "h_intl": {"kk": "Халықаралық тағылымдамалар", "en": "International internships", "ru": "Международные стажировки"},
+ "intl_sub": {"kk": "Шетелдегі университеттер мен ғылыми орталықтарда өткен тағылымдамалар.", "en": "Internships at universities and research centres abroad.", "ru": "Стажировки в зарубежных университетах и научных центрах."},
+ "in1t": {"kk": "Индонезия, Паданг", "en": "Indonesia, Padang", "ru": "Индонезия, Паданг"},
+ "in1": {"kk": "Universitas Andalas. EQUITY халықаралық алмасу бағдарламасы (Enhancing Quality Education for International University Recognition). Сертификат бар.", "en": "Universitas Andalas. EQUITY international exchange programme (Enhancing Quality Education for International University Recognition). Certificate received.", "ru": "Universitas Andalas. Международная программа обмена EQUITY (Enhancing Quality Education for International University Recognition). Получен сертификат."},
+ "in2t": {"kk": "Үндістан", "en": "India", "ru": "Индия"},
+ "in2": {"kk": "Халықаралық ғылыми тағылымдама.", "en": "International research internship.", "ru": "Международная научная стажировка."},
+ "in3t": {"kk": "Түркия", "en": "Türkiye", "ru": "Турция"},
+ "in3": {"kk": "Халықаралық ғылыми тағылымдама.", "en": "International research internship.", "ru": "Международная научная стажировка."},
+ "in4t": {"kk": "Ресей, Мәскеу", "en": "Russia, Moscow", "ru": "Россия, Москва"},
+ "in4": {"kk": "Ғылыми тағылымдама.", "en": "Research internship.", "ru": "Научная стажировка."},
+ "in5t": {"kk": "Ресей, Томск", "en": "Russia, Tomsk", "ru": "Россия, Томск"},
+ "in5": {"kk": "Ғылыми тағылымдама.", "en": "Research internship.", "ru": "Научная стажировка."},
  "extra": {"kk": "Қосымша", "en": "Additional", "ru": "Дополнительно"},
  "w3": {"kk": "№2 арнайы мектеп", "en": "Special School No. 2", "ru": "Специальная школа №2"},
  "sb_f6": {"kk": "Қосымша: №2 арнайы мектеп", "en": "Additional: Special School No. 2", "ru": "Дополнительно: специальная школа №2"},

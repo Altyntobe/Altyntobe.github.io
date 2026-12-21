@@ -223,3 +223,10 @@ nav a { margin-left: 12px; font-size: 13.5px; }
 .id small { font-size: 12px; color: var(--muted); }
 .certs td:nth-child(4), .certs td:nth-child(2) { white-space: nowrap; }
 .certs td:nth-child(5) { min-width: 140px; }
+
+/* Халықаралық тағылымдамалар */
+.intl .trip { position: relative; }
+.intl .flag { font-size: 34px; line-height: 1; margin-bottom: 12px; }
+.intl .when { display: inline-block; font-size: 13px; font-weight: 600; color: var(--gold); background: rgba(251,191,36,.1); border: 1px solid rgba(251,191,36,.3); border-radius: 999px; padding: 3px 10px; margin-bottom: 10px; }
+nav { white-space: nowrap; }
+@media (min-width: 1301px) and (max-width: 1560px) { nav a[href="#news"], nav a[href="#copyright"] { display: none; } }
