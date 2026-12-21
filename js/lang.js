@@ -11,9 +11,9 @@ const T = {
  "nw3": {"kk": "7 бағдарлама мен деректер базасы авторлық құқықпен тіркелді (3-еуі студенттермен бірге).", "en": "7 programs and databases registered with copyright certificates (3 of them with students).", "ru": "Зарегистрированы 7 авторских свидетельств на программы и базы данных (3 — совместно со студентами)."},
  "nw4": {"kk": "Hybrid Span-QA мақаласы IEEE Access журналында (WoS Q2, Scopus Q1) жарияланды.", "en": "Hybrid Span-QA paper published in IEEE Access (WoS Q2, Scopus Q1).", "ru": "Статья о Hybrid Span-QA опубликована в IEEE Access (WoS Q2, Scopus Q1)."},
  "sb_name": {"kk": "Ергеш Манас Жантуғанұлы", "en": "Manas Yergesh", "ru": "Ергеш Манас Жантуғанұлы"},
- "sb_role": {"kk": "PhD, информатика · аға оқытушы", "en": "PhD in Computer Science · Senior Lecturer", "ru": "PhD, информатика · старший преподаватель"},
+ "sb_role": {"kk": "PhD, ассистент-профессор", "en": "PhD, Assistant Professor", "ru": "PhD, ассистент-профессор"},
  "sb_f1": {"kk": "PhD, Л.Н. Гумилев атындағы ЕҰУ (2026)", "en": "PhD, L.N. Gumilyov ENU (2026)", "ru": "PhD, ЕНУ им. Л.Н. Гумилева (2026)"},
- "sb_f3": {"kk": "Қ. Құлажанов атындағы ҚазТБУ, аға оқытушы", "en": "K. Kulazhanov KazUTB, Senior Lecturer", "ru": "КазУТБ им. К. Кулажанова, старший преподаватель"},
+ "sb_f3": {"kk": "Қ. Құлажанов атындағы ҚазТБУ, ассистент-профессор", "en": "K. Kulazhanov KazUTB, Assistant Professor", "ru": "КазУТБ им. К. Кулажанова, ассистент-профессор"},
  "sb_f4": {"kk": "16 мақала · 7 авторлық куәлік", "en": "16 publications · 7 copyright certificates", "ru": "16 публикаций · 7 авторских свидетельств"},
  "sb_f5": {"kk": "Астана, Қазақстан", "en": "Astana, Kazakhstan", "ru": "Астана, Казахстан"},
  "sb_cv": {"kk": "Толық резюме", "en": "Full CV", "ru": "Полное резюме"},
@@ -143,9 +143,9 @@ const T = {
   "ru": "Сейчас"
  },
  "w2": {
-  "kk": "Аға оқытушы, «Ақпараттық технологиялар» кафедрасы — Қ. Құлажанов атындағы ҚазТБУ",
-  "en": "Senior Lecturer, Department of Information Technology — K. Kulazhanov Kazakh University of Technology and Business",
-  "ru": "Старший преподаватель, кафедра «Информационные технологии» — КазУТБ им. К. Кулажанова"
+  "kk": "PhD, ассистент-профессор, «Ақпараттық технологиялар» кафедрасы — Қ. Құлажанов атындағы ҚазТБУ",
+  "en": "PhD, Assistant Professor, Department of Information Technology — K. Kulazhanov Kazakh University of Technology and Business",
+  "ru": "PhD, ассистент-профессор, кафедра «Информационные технологии» — КазУТБ им. К. Кулажанова"
  },
  "c_onto": {
   "kk": "Онтология",
