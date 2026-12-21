@@ -11,12 +11,43 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <!-- Сол жақ тұрақты панель (резюме) -->
+  <aside class="side">
+    <div class="photo">
+      <img src="img/photo.jpg" alt="Manas Yergesh" onerror="this.remove()">
+      <span>МЕ</span>
+    </div>
+    <h2 class="side-name" data-i18n="sb_name">Ергеш Манас Жантуғанұлы</h2>
+    <p class="side-role" data-i18n="sb_role">PhD, информатика · аға оқытушы</p>
+    <ul class="side-facts">
+      <li>🎓 <span data-i18n="sb_f1">PhD, Л.Н. Гумилев атындағы ЕҰУ (2026)</span></li>
+      <li>🏛 <span data-i18n="sb_f2">Халықаралық Астана университеті</span></li>
+      <li>🏛 <span data-i18n="sb_f3">Қ. Құлажанов атындағы ҚазТБУ</span></li>
+      <li>📄 <span data-i18n="sb_f4">16 мақала · 7 авторлық куәлік</span></li>
+      <li>📍 <span data-i18n="sb_f5">Астана, Қазақстан</span></li>
+    </ul>
+    <div class="side-contacts">
+      <a href="tel:+77072369775">📞 +7 707 236 97 75</a>
+      <a href="https://wa.me/77072369775" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="mailto:shymkent9011@gmail.com">✉ shymkent9011@gmail.com</a>
+      <a href="mailto:shymkent90@mail.ru">✉ shymkent90@mail.ru</a>
+    </div>
+    <div class="side-icons">
+      <a href="https://www.instagram.com/manas_yergesh/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@manas_yergesh" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://orcid.org/0000-0002-2180-293X" target="_blank" rel="noopener">ORCID</a>
+      <a href="https://www.scopus.com/authid/detail.uri?authorId=57195281014" target="_blank" rel="noopener">Scopus</a>
+    </div>
+    <a class="btn primary side-cv" href="#cv" data-i18n="sb_cv">Толық резюме</a>
+  </aside>
+
 
   <!-- Мәзір -->
   <header class="topbar">
     <div class="wrap nav">
       <a href="#" class="logo">М<span>Е</span></a>
       <nav>
+        <a href="#news"><span data-i18n="n_news">Жаңалықтар</span></a>
         <a href="#about"><span data-i18n="n_about">Мен туралы</span></a>
         <a href="#projects"><span data-i18n="n_projects">Жобалар</span></a>
         <a href="#papers"><span data-i18n="n_papers">Мақалалар</span></a>
@@ -43,13 +74,25 @@
           <a href="#contact" class="btn ghost" data-i18n="b_contact">Хабарласу</a>
         </div>
       </div>
-      <div class="avatar"><div class="avatar-ring">МЕ</div></div>
     </div>
     <div class="wrap stats">
       <div class="stat"><b>16</b><span data-i18n="s1">ғылыми еңбек</span></div>
       <div class="stat"><b>7</b><span data-i18n="s2">авторлық куәлік</span></div>
       <div class="stat"><b>12</b><span data-i18n="s3">жыл тәжірибе</span></div>
       <div class="stat"><b>h = 3</b><span data-i18n="s4">Scopus индексі</span></div>
+    </div>
+  </section>
+
+  <!-- Жаңалықтар -->
+  <section id="news" class="section news">
+    <div class="wrap">
+      <h2 data-i18n="h_news">Жаңалықтар</h2>
+      <ul class="news-list">
+        <li><time>13.11.2026</time><span data-i18n="nw1">PhD диссертациясын Л.Н. Гумилев атындағы ЕҰУ диссертациялық кеңесінде сәтті қорғадым.</span></li>
+        <li><time>2026</time><span data-i18n="nw2">Сұрақ-жауап жүйелері бойынша үш мақала ҚР ККСОН журналдарында жарияланды.</span></li>
+        <li><time>2026</time><span data-i18n="nw3">7 бағдарлама мен деректер базасы авторлық құқықпен тіркелді (3-еуі студенттермен бірге).</span></li>
+        <li><time>2025</time><span data-i18n="nw4">Hybrid Span-QA мақаласы IEEE Access журналында (WoS Q2, Scopus Q1) жарияланды.</span></li>
+      </ul>
     </div>
   </section>
 

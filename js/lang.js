@@ -1,6 +1,20 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "n_news": {"kk": "Жаңалықтар", "en": "News", "ru": "Новости"},
+ "h_news": {"kk": "Жаңалықтар", "en": "News", "ru": "Новости"},
+ "nw1": {"kk": "PhD диссертациясын Л.Н. Гумилев атындағы ЕҰУ диссертациялық кеңесінде сәтті қорғадым.", "en": "Successfully defended my PhD dissertation at L.N. Gumilyov Eurasian National University.", "ru": "Успешно защитил PhD-диссертацию в диссертационном совете ЕНУ им. Л.Н. Гумилева."},
+ "nw2": {"kk": "Сұрақ-жауап жүйелері бойынша үш мақала ҚР ККСОН журналдарында жарияланды.", "en": "Three articles on question-answering systems published in KKSON-recommended journals.", "ru": "Три статьи по вопросно-ответным системам опубликованы в журналах, рекомендованных ККСОН."},
+ "nw3": {"kk": "7 бағдарлама мен деректер базасы авторлық құқықпен тіркелді (3-еуі студенттермен бірге).", "en": "7 programs and databases registered with copyright certificates (3 of them with students).", "ru": "Зарегистрированы 7 авторских свидетельств на программы и базы данных (3 — совместно со студентами)."},
+ "nw4": {"kk": "Hybrid Span-QA мақаласы IEEE Access журналында (WoS Q2, Scopus Q1) жарияланды.", "en": "Hybrid Span-QA paper published in IEEE Access (WoS Q2, Scopus Q1).", "ru": "Статья о Hybrid Span-QA опубликована в IEEE Access (WoS Q2, Scopus Q1)."},
+ "sb_name": {"kk": "Ергеш Манас Жантуғанұлы", "en": "Manas Yergesh", "ru": "Ергеш Манас Жантуганович"},
+ "sb_role": {"kk": "PhD, информатика · аға оқытушы", "en": "PhD in Computer Science · Senior Lecturer", "ru": "PhD, информатика · старший преподаватель"},
+ "sb_f1": {"kk": "PhD, Л.Н. Гумилев атындағы ЕҰУ (2026)", "en": "PhD, L.N. Gumilyov ENU (2026)", "ru": "PhD, ЕНУ им. Л.Н. Гумилева (2026)"},
+ "sb_f2": {"kk": "Халықаралық Астана университеті", "en": "Astana International University", "ru": "Международный университет Астана"},
+ "sb_f3": {"kk": "Қ. Құлажанов атындағы ҚазТБУ", "en": "K. Kulazhanov KazUTB", "ru": "КазУТБ им. К. Кулажанова"},
+ "sb_f4": {"kk": "16 мақала · 7 авторлық куәлік", "en": "16 publications · 7 copyright certificates", "ru": "16 публикаций · 7 авторских свидетельств"},
+ "sb_f5": {"kk": "Астана, Қазақстан", "en": "Astana, Kazakhstan", "ru": "Астана, Казахстан"},
+ "sb_cv": {"kk": "Толық резюме", "en": "Full CV", "ru": "Полное резюме"},
  "title": {
   "kk": "Манас Ергеш — PhD, информатика",
   "en": "Manas Yergesh — PhD, Computer Science",
