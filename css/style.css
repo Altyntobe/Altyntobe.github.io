@@ -210,3 +210,14 @@ nav a { margin-left: 12px; font-size: 13.5px; }
   .news-list li { flex-direction: column; gap: 4px; }
   .topbar .nav { height: auto; padding: 12px 22px; }
 }
+
+/* ===== ORCID / Scopus / WoS ===== */
+.ids { display: grid; gap: 8px; margin-bottom: 16px; text-align: left; }
+.id { display: flex; align-items: center; gap: 10px; text-decoration: none; padding: 8px 12px; border-radius: 10px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); transition: border-color .2s; }
+.id:hover { border-color: var(--accent2); }
+.id svg, .id i { width: 28px; height: 28px; flex: none; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 10px; font-weight: 800; }
+.id.scopus i { background: #e9711c; color: #fff; }
+.id.wos i { background: #5e33bf; color: #fff; font-size: 9px; }
+.id span { display: flex; flex-direction: column; line-height: 1.25; }
+.id b { font-size: 13px; color: var(--text); }
+.id small { font-size: 12px; color: var(--muted); }
