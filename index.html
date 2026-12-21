@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Манас Ергеш — PhD, информатика</title>
+  <meta name="description" content="Manas Yergesh — PhD, NLP for Kazakh, ontologies, question answering. Манас Ергеш — PhD, информатика.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Мәзір -->
+  <header class="topbar">
+    <div class="wrap nav">
+      <a href="#" class="logo">М<span>Е</span></a>
+      <nav>
+        <a href="#about"><span data-i18n="n_about">Мен туралы</span></a>
+        <a href="#projects"><span data-i18n="n_projects">Жобалар</span></a>
+        <a href="#papers"><span data-i18n="n_papers">Мақалалар</span></a>
+        <a href="#copyright"><span data-i18n="n_certs">Куәліктер</span></a>
+        <a href="#cv"><span data-i18n="n_cv">Резюме</span></a>
+        <a href="#games"><span data-i18n="n_games">Ойындар</span></a>
+        <a href="#contact" class="nav-btn"><span data-i18n="n_contact">Байланыс</span></a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="kk">ҚАЗ</button><button data-lang="en">ENG</button><button data-lang="ru">РУС</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Басты блок -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="tag" data-i18n="tag">PhD · Информатика · Жасанды интеллект</p>
+        <h1><span data-i18n="first">Манас</span> <span class="grad" data-i18n="last">Ергеш</span></h1>
+        <p class="lead" data-i18n="lead">Қазақ тіліне арналған табиғи тілді өңдеу (NLP), онтологиялар және интеллектуалды сұрақ-жауап жүйелерін зерттеймін. Студенттерге бағдарламалау мен компьютерлік жүйелерді үйретемін, ойындар жасаймын.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn primary" data-i18n="b_projects">Жобаларым</a>
+          <a href="#contact" class="btn ghost" data-i18n="b_contact">Хабарласу</a>
+        </div>
+      </div>
+      <div class="avatar"><div class="avatar-ring">МЕ</div></div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b>16</b><span data-i18n="s1">ғылыми еңбек</span></div>
+      <div class="stat"><b>7</b><span data-i18n="s2">авторлық куәлік</span></div>
+      <div class="stat"><b>12</b><span data-i18n="s3">жыл тәжірибе</span></div>
+      <div class="stat"><b>h = 3</b><span data-i18n="s4">Scopus индексі</span></div>
+    </div>
+  </section>
+
+  <!-- Мен туралы -->
+  <section id="about" class="section">
+    <div class="wrap">
+      <h2 data-i18n="h_about">Мен туралы</h2>
+      <div class="grid two">
+        <div class="card">
+          <h3 data-i18n="edu">🎓 Білімі</h3>
+          <ul class="timeline">
+            <li><b>2026</b> <span data-i18n="e1">PhD, 8D06102 «Информатика» — Л.Н. Гумилев атындағы ЕҰУ</span></li>
+            <li><b>2014</b> <span data-i18n="e2">Техника ғылымдарының магистрі, «Теориялық информатика» — ЕҰУ</span></li>
+            <li><b>2012</b> <span data-i18n="e3">Бакалавр, «Қолданбалы информатика» — ЕҰУ</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="work">💼 Жұмыс</h3>
+          <ul class="timeline">
+            <li><b data-i18n="now">Қазір</b> <span data-i18n="w1">Аға оқытушы, Ақпараттық технологиялар және инженерия жоғары мектебі — Халықаралық Астана университеті</span></li>
+            <li><b data-i18n="now">Қазір</b> <span data-i18n="w2">Аға оқытушы, «Ақпараттық технологиялар» кафедрасы — Қ. Құлажанов атындағы ҚазТБУ</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="chips">
+        <span>NLP</span><span>RAG</span><span data-i18n="c_onto">Онтология</span><span>BERT / KazBERT</span>
+        <span>Python</span><span>Hugging Face</span><span data-i18n="c_kg">Білім графтары</span><span>Firebase</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Жобалар -->
+  <section id="projects" class="section alt">
+    <div class="wrap">
+      <h2 data-i18n="h_projects">Жобалар</h2>
+      <div class="grid three">
+        <article class="card project"><div class="icon">📚</div><h3>Qazaq History QA</h3><p data-i18n="p1">«Қазақстан тарихы» пәні бойынша қазақша сұрақтарға жауап беретін веб-платформа. EduRAG-TutorKZ моделіне негізделген.</p></article>
+        <article class="card project"><div class="icon">🧠</div><h3>KAZHISTEDU</h3><p data-i18n="p2">5–11 сынып оқулықтарынан құрылған корпус, пәндік онтология және терминологиялық тезаурус.</p></article>
+        <article class="card project"><div class="icon">💬</div><h3 data-i18n="p3t">Эмоцияны тану</h3><p data-i18n="p3">AP22787194 гранттық жобасы: қазақтілді мәтіндердегі эмоцияны тану модельдері мен әдістері.</p></article>
+        <article class="card project"><div class="icon">🙂</div><h3>FACE-ID</h3><p data-i18n="p4">Студенттермен бірге жасалған тұлғаны тану бағдарламасы. Авторлық куәлікпен тіркелген.</p></article>
+        <article class="card project"><div class="icon">🌱</div><h3>AI-Baqsha</h3><p data-i18n="p5">Бақша мен өсімдіктерге арналған ЖИ көмекшісі. Студенттермен бірлескен жоба.</p></article>
+        <article class="card project"><div class="icon">🥗</div><h3>FOOD Tracker</h3><p data-i18n="p6">Тамақтануды бақылау қосымшасы. Студенттермен бірлескен жоба.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Жарияланымдар -->
+  <section id="papers" class="section">
+    <div class="wrap">
+      <h2 data-i18n="h_papers">Ғылыми жарияланымдар</h2>
+      <p data-i18n="pap_sub" class="sub">Барлығы 16 еңбек: Web of Science / Scopus — 5, ҒЖБССҚК (ККСОН) ұсынған басылымдар — 6, басқа басылымдар мен конференциялар — 5. Scopus: 5 құжат, 35 дәйексөз, h-индекс 3.</p>
+
+      <h3 class="group" data-i18n="g_wos">Web of Science және Scopus</h3>
+      <ol class="pub">
+        <li><b>Yergesh M.</b>, Yergesh B., Sharipbay A., Seker S.E., Maxutova K. Development of a Hybrid Span-QA Model With Ontology Integration for Semantic Enrichment of Answers // <i>IEEE Access</i>. 2025. Vol. 13. P. 165927–165940. <a href="https://doi.org/10.1109/ACCESS.2025.3608820" target="_blank" rel="noopener">DOI</a> <em>WoS SCIE Q2 · Scopus Q1</em></li>
+        <li><b>Yergesh M.</b>, Sharipbay A., Sadi E.S., Yergesh B., Orynbay L., Maxutova K. A System for Classifying Kazakh Language Documents: Morphological Analysis and Automatic Keyword Identification // <i>2024 IEEE PIERE</i>. Novosibirsk, 2024. P. 1780–1786. <a href="https://doi.org/10.1109/PIERE62470.2024.10804927" target="_blank" rel="noopener">DOI</a> <em>Scopus</em></li>
+        <li>Maksutova K., Niyazova R., Talgat A., Anetova A., <b>Yergesh M.</b> Synthesis of Concepts and Applications of Information Intelligent Systems and Knowledge Bases in Computer Science: A Systematic Literature Review // <i>Ingénierie des Systèmes d'Information</i>. 2024. Vol. 29, No. 2. P. 591–598. <a href="https://doi.org/10.18280/isi.290220" target="_blank" rel="noopener">DOI</a> <em>Scopus</em></li>
+        <li>Akishev K., Tulegulov A., Kalkenov A., Aryngazin K., Nurtai Z., Yergaliyev D., <b>Manas Y.</b>, Jumagaliyeva A. Development of an Intelligent System Automating Managerial Decision-Making Using Big Data // <i>Eastern-European Journal of Enterprise Technologies</i>. 2023. Vol. 6, No. 3(126). P. 27–35. <a href="https://doi.org/10.15587/1729-4061.2023.289395" target="_blank" rel="noopener">DOI</a> <em>Scopus</em></li>
+        <li>Yergesh B., Bekmanova G., Sharipbay A., <b>Yergesh M.</b> Ontology-Based Sentiment Analysis of Kazakh Sentences // <i>ICCSA 2017, Lecture Notes in Computer Science</i>. Springer, 2017. Vol. 10406. P. 669–677. <a href="https://doi.org/10.1007/978-3-319-62398-6_47" target="_blank" rel="noopener">DOI</a> <em>Scopus</em></li>
+      </ol>
+
+      <h3 class="group" data-i18n="g_kk">ҒЖБССҚК (ККСОН) ұсынған басылымдар</h3>
+      <ol class="pub">
+        <li><b>Yergesh M.</b>, Maxutova K., Barlybayev A., Tleubayeva A., Orazayeva A., Abildina A. A Reproducible Evaluation of Ontology-Guided Hybrid Extractive Question Answering for Kazakh History // <i>Scientific Journal of Astana IT University</i>. 2026. Vol. 26. P. 151–166. <a href="https://doi.org/10.37943/HRBD3124" target="_blank" rel="noopener">DOI</a></li>
+        <li><b>Ергеш М.Ж.</b>, Ергеш Б.Ж., Максутова К.М., Тулегулов А.Д. Онтологиялық тезаурусты қолдану әдістемесі: сұрақ-жауап жүйелеріне арналған бағдарламалық модуль құру // <i>ҚазТБУ хабаршысы</i>. 2026. № 1(30). Б. 153–170. <a href="https://doi.org/10.58805/kazutb.v.1.30-1415" target="_blank" rel="noopener">DOI</a></li>
+        <li><b>Ергеш М.Ж.</b>, Ергеш Б.Ж., Оразаева А.Р., Талгат А. Построение и лингвистический анализ вопросно-ответного корпуса Kazakh HistoryQA // <i>Вестник Университета Шакарима. Технические науки</i>. 2026. № 1(21). С. 126–134. <a href="https://doi.org/10.53360/2788-7995-2026-1%2821%29-14" target="_blank" rel="noopener">DOI</a></li>
+        <li><b>Yergesh M.Zh.</b>, Yergesh B.Zh., Abdukarimova A.A., Orazayeva A.R. KAZHISTEDU: Digitization, Structuring, and Ontology of the "History of Kazakhstan" Educational Materials // <i>Вестник АУЭС</i>. 2025. № 4(71). С. 162–172. <a href="https://doi.org/10.51775/2790-0886_2025_71_4_162" target="_blank" rel="noopener">DOI</a></li>
+        <li>Akishev K.M., Tulegulov A.D., Baizharikova M., Amankul T., <b>Yergesh M.</b> Capabilities of NB-IoT Technology for Solving Tasks of Monitoring, Accounting and Collecting Data on Electricity Consumption // <i>Вестник Торайгыров университета. Энергетическая серия</i>. 2023. № 2. С. 12–24. <a href="https://doi.org/10.48081/BLJO4853" target="_blank" rel="noopener">DOI</a></li>
+        <li>Тулегулов А.Д., Исмаилов А., Ермеков Н.Т., Кочегаров И.И., <b>Ергеш М.Ж.</b> Классические методы машинного обучения для цифровых образовательных технологий // <i>Вестник КазУТБ</i>. 2020. № 4. С. 41–47.</li>
+      </ol>
+
+      <h3 class="group" data-i18n="g_other">Басқа басылымдар мен конференциялар</h3>
+      <ol class="pub">
+        <li>Maksutova K., Niyazova R., Talgat A., Tokhaeva A., <b>Ergesh M.</b> Интеллектуалды жүйелер білім беру саласында: тарихы мен болашағы // <i>Глобальная наука и инновация 2023: Центральная Азия</i>. Астана, 2023. № 1(19), т. VI. Б. 31–36.</li>
+        <li>Тлеужанова Қ.Е., Ажбаева Э.Ж., Хайрулла Ш.Т., <b>Ергеш М.Ж.</b> IT-жобаларды енгізудің тиімділігі // <i>«Лучший научный сотрудник – 2023»</i>. Астана, 2023. Т. IX. Б. 71–74.</li>
+        <li>Максутова К.М., Талғат А., Тохаева А.О., <b>Ергеш М.Ж.</b>, Сабыр Ә. Информатика және онтология // <i>Глобальная наука и инновация 2022: Центральная Азия</i>. Астана, 2022. № 4(18), т. I. Б. 24–27.</li>
+        <li>Талгат А., Максутова К.М., <b>Ергеш М.Ж.</b> Қызмет көрсетуді ақпараттық-коммуникациялық қамтамасыз етудің қазіргі жағдайы және даму болашағы // <i>«Современные инженерные инновации и технологии»</i>. Көкшетау, 2021. Т. 1. Б. 115–118.</li>
+        <li>Максутова К.М., Талғат А., <b>Ергеш М.Ж.</b> ICT ONLINE LEARNING жобасы // <i>«Современные инженерные инновации и технологии»</i>. Көкшетау, 2021. Т. 1. Б. 89–91.</li>
+      </ol>
+
+      
+      <p class="links">
+        <a href="https://orcid.org/0000-0002-2180-293X" target="_blank" rel="noopener">ORCID: 0000-0002-2180-293X</a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=57195281014" target="_blank" rel="noopener">Scopus ID: 57195281014</a>
+        <span>WoS ResearcherID: JNT-4001-2023</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Авторлық куәліктер -->
+  <section id="copyright" class="section alt">
+    <div class="wrap">
+      <h2 data-i18n="h_certs">Авторлық куәліктер</h2>
+      <p data-i18n="cert_sub" class="sub">Авторлық құқықпен қорғалатын объектілердің мемлекеттік тізіліміне енгізілген 7 куәлік (ҚР ӘМ «Ұлттық зияткерлік меншік институты»).</p>
+      <div class="table-wrap">
+        <table class="certs">
+          <thead><tr><th data-i18n="th1">№</th><th data-i18n="th2">Күні</th><th data-i18n="th3">Атауы</th><th data-i18n="th4">Түрі</th><th data-i18n="th5">Бірлескен авторы</th></tr></thead>
+          <tbody>
+            <tr><td>72880</td><td>22.05.2026</td><td>FOOD Tracker</td><td><span data-i18n="prog">компьютерлік бағдарлама</span></td><td>Абдрахманова А.М.</td></tr>
+            <tr><td>72290</td><td>18.05.2026</td><td>AI-Baqsha</td><td><span data-i18n="prog">компьютерлік бағдарлама</span></td><td>Ерікқызы А.</td></tr>
+            <tr><td>72233</td><td>18.05.2026</td><td>FACE-ID</td><td><span data-i18n="prog">компьютерлік бағдарлама</span></td><td>Байжиеновна С.А.</td></tr>
+            <tr><td>69139</td><td>27.03.2026</td><td>Qaz-History-AI — «Қазақстан тарихы» пәніне арналған қазақ тіліндегі генеративті интеллектуалды сұрақ-жауап жүйесі</td><td><span data-i18n="prog">компьютерлік бағдарлама</span></td><td><span data-i18n="solo">жеке автор</span></td></tr>
+            <tr><td>68722</td><td>16.03.2026</td><td>Орта білім беру үшін қазақ тілінде интеллектуалды сұрақ-жауап жүйесін құру</td><td><span data-i18n="prog">компьютерлік бағдарлама</span></td><td><span data-i18n="solo">жеке автор</span></td></tr>
+            <tr><td>67388</td><td>12.02.2026</td><td>EduRAG-TutorKZ: онтология-ориентированная воспроизводимая контекстно-обоснованная обучающая QA-система для казахского школьного образования</td><td><span data-i18n="prog">компьютерлік бағдарлама</span></td><td>Шәріпбай А.Ә.</td></tr>
+            <tr><td>66905</td><td>30.01.2026</td><td>База данных «Корпус по истории Казахстана с онтологией и тезаурусом»</td><td><span data-i18n="db">деректер базасы</span></td><td><span data-i18n="solo">жеке автор</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Резюме -->
+  <section id="cv" class="section">
+    <div class="wrap">
+      <h2 data-i18n="h_cv">Резюме</h2>
+      <div class="grid two">
+        <div class="card">
+          <h3 data-i18n="diss">📜 PhD диссертациясы</h3>
+          <p data-i18n="d1"><b>Тақырыбы:</b> «Қазақ тіліндегі мектеп пәндері бойынша интеллектуалды сұрақ-жауап жүйесін жасау технологиясы». ЕҰУ «Жасанды интеллект технологиялары» кафедрасы.</p>
+          <p data-i18n="d2"><b>Қорғау:</b> 2026 жылғы 13 қараша, Л.Н. Гумилев атындағы ЕҰУ диссертациялық кеңесі, қазақ тілінде.</p>
+          <p data-i18n="d3"><b>Ғылыми кеңесшілер:</b> Шәріпбай А.Ә., т.ғ.д., профессор (ЕҰУ); Sadi Evren Seker, PhD, профессор (University of Texas at Dallas, АҚШ).</p>
+          <p data-i18n="d4"><b>Рецензенттер:</b> Тукеев У.А., т.ғ.д., профессор (әл-Фараби атындағы ҚазҰУ); Шоманов А.С., PhD (Nazarbayev University).</p>
+          <p data-i18n="d5"><b>Нәтижелері:</b> KAZHISTEDU корпусы мен білім базасы; пәндік онтология, тезаурус, RDF-триплеттер; EduRAG-TutorKZ моделі (QA F1 = 0,875, EM = 0,809; сұрақ генерациясы F1 = 0,864; іздеу nDCG@10 = 0,925); Qazaq History QA веб-платформасы.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="rp">🔬 Ғылыми жобалар</h3>
+          <ul class="timeline">
+            <li><b>AP22787194</b> <span data-i18n="r1">«Қазақтілді мәтіндердегі эмоцияны тану модельдері мен әдістерін әзірлеу» — гранттық жобаның орындаушысы (ЕҰУ, ҚР ҒЖБМ).</span></li>
+            <li><b data-i18n="r2t">Сайт конструкторы</b> <span data-i18n="r2">— нашар көретіндерге арналған, қазақ тіліндегі сөйлеу синтезаторы арқылы сайтты дыбыстайтын адаптивті сайттар технологиясы; кітапхана сайтына енгізілген.</span></li>
+            <li><b>KAZHISTEDU / Qazaq History QA</b> <span data-i18n="r3">— 5–11 сынып «Қазақстан тарихы» оқулықтары бойынша корпус, онтология және сұрақ-жауап платформасы; 4 авторлық куәлікпен қорғалған.</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 data-i18n="teach">👨‍🏫 Оқытушылық қызмет</h3>
+          <p data-i18n="t1">Жалпы ғылыми-педагогикалық өтілі — 12 жыл.</p>
+          <p data-i18n="t2"><b>Пәндері:</b> «Компьютерлік жүйелер сәулеті», «Операциялық жүйелер», «Компьютерлік желілер және бұлтты технологиялар».</p>
+          <p data-i18n="t3"><b>Әдістемелік жұмыс:</b> силлабус, дәрістер кешені, глоссарий, зертханалық сабақтар мен БӨЖ/БОӨЖ нұсқаулары.</p>
+          <p data-i18n="t4"><b>Жетекшілік:</b> бакалаврлардың дипломдық жұмыстары мен практикасы; студенттермен бірлескен 3 бағдарлама авторлық куәлікпен тіркелген.</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="qual">📈 Біліктілікті арттыру</h3>
+          <ul class="timeline">
+            <li><b>2025</b> «Нейросети: практический курс. Введение» — Skillbox</li>
+            <li><b>2025</b> «Сервисы ИИ – секретное оружие современного преподавателя» <span data-i18n="q2">— Алматы технологиялық университеті, 72 сағат</span></li>
+            <li><b>2021</b> «Локальные сети и Интернет» <span data-i18n="q3">— ИНТУИТ, 72 сағат</span></li>
+          </ul>
+          <h3 style="margin-top:18px" data-i18n="langs_h">🌐 Тілдер</h3>
+          <p data-i18n="langs">Қазақ (ана тілі), орыс, ағылшын.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:20px">
+        <h3 data-i18n="skills">🛠 Кәсіби дағдылар</h3>
+        <p data-i18n="k1"><b>NLP:</b> қазақ тіліндегі сұрақ-жауап жүйелері (extractive QA, RAG), сұрақ генерациясы, мәтін жіктеу, морфологиялық талдау, кілт сөздер, тоналдылық пен эмоцияны тану.</p>
+        <p data-i18n="k2"><b>Модельдер:</b> BERT-тектес трансформерлер (KazBERT, mBERT, XLM-RoBERTa), гибридті нейро-символдық архитектуралар.</p>
+        <p data-i18n="k3"><b>Білімді ұсыну:</b> онтология, тезаурус, RDF, OWL/SHACL, білім графтары.</p>
+        <p data-i18n="k4"><b>Деректер:</b> корпус құру, OCR, нормализациялау, QA-аннотациялау; EM, F1, P@k, nDCG, MRR.</p>
+        <p data-i18n="k5"><b>Құралдар:</b> Python, Hugging Face, Firebase, Google Cloud Run, веб-платформалар.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ойындар -->
+  <section id="games" class="section alt">
+    <div class="wrap">
+      <h2 data-i18n="h_games">Ойындар</h2>
+      <div class="grid three">
+        <div class="card game soon" data-soon="★"><div class="icon">🔢</div><h3 data-i18n="g1t">Судоку</h3><p data-i18n="g1">Жақында осында ойнауға болады.</p></div>
+        <div class="card game soon" data-soon="★"><div class="icon">🔤</div><h3 data-i18n="g2t">Сөзжұмбақ</h3><p data-i18n="g2">Қазақ тіліндегі интеллектуалды сөзжұмбақ. Жақында.</p></div>
+        <div class="card game soon" data-soon="★"><div class="icon">🎮</div><h3 data-i18n="g3t">Жаңа ойын</h3><p data-i18n="g3">Келесі ойын дайындалуда.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Байланыс -->
+  <section id="contact" class="section contact">
+    <div class="wrap">
+      <h2 data-i18n="h_contact">Байланыс</h2>
+      <p data-i18n="contact_p">Бірлескен жоба, зерттеу немесе сабақ бойынша жазыңыз.</p>
+      <a class="btn primary big" href="mailto:shymkent90@mail.ru">✉ shymkent90@mail.ru</a>
+      <div class="socials">
+        <a class="btn ghost" href="https://www.instagram.com/manas_yergesh/" target="_blank" rel="noopener">Instagram @manas_yergesh</a>
+        <a class="btn ghost" href="https://www.tiktok.com/@manas_yergesh" target="_blank" rel="noopener">TikTok @manas_yergesh</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year">2026</span> <span data-i18n="foot">Манас Ергеш · Астана</span></p>
+  </footer>
+
+  <script src="js/lang.js"></script>
+</body>
+</html>
