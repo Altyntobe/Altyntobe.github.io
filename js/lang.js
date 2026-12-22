@@ -1,6 +1,26 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "q4": {
+  "kk": "— «Консалтинг Софт» ЖШС, Астана",
+  "en": "— Consulting Soft LLP, Astana",
+  "ru": "— ТОО «Консалтинг Софт», Астана"
+ },
+ "k8": {
+  "kk": "<b>Веб және медиа:</b> WordPress, Joomla, Adobe Photoshop, Premiere Pro, Pinnacle Studio.",
+  "en": "<b>Web and media:</b> WordPress, Joomla, Adobe Photoshop, Premiere Pro, Pinnacle Studio.",
+  "ru": "<b>Веб и медиа:</b> WordPress, Joomla, Adobe Photoshop, Premiere Pro, Pinnacle Studio."
+ },
+ "k7": {
+  "kk": "<b>Жүйелік әкімшілік:</b> Windows Server, Active Directory, локальді желілер, Kerio WinRoute Firewall.",
+  "en": "<b>System administration:</b> Windows Server, Active Directory, local networks, Kerio WinRoute Firewall.",
+  "ru": "<b>Системное администрирование:</b> Windows Server, Active Directory, локальные сети, Kerio WinRoute Firewall."
+ },
+ "k6": {
+  "kk": "<b>Құралдар мен бұлт:</b> VS Code, Visual Studio, GitHub, Firebase, Firestore, Google Cloud Run.",
+  "en": "<b>Tools and cloud:</b> VS Code, Visual Studio, GitHub, Firebase, Firestore, Google Cloud Run.",
+  "ru": "<b>Инструменты и облако:</b> VS Code, Visual Studio, GitHub, Firebase, Firestore, Google Cloud Run."
+ },
  "w13": {
   "kk": "Жеке кәсіпкер — өз ісі",
   "en": "Individual entrepreneur — own business",
@@ -228,9 +248,9 @@ const T = {
   "ru": "авторских свидетельств"
  },
  "s3": {
-  "kk": "жыл тәжірибе",
-  "en": "years of experience",
-  "ru": "лет опыта"
+  "kk": "жыл педагогикалық өтіл",
+  "en": "years of teaching",
+  "ru": "лет педагогического стажа"
  },
  "s4": {
   "kk": "Scopus индексі",
@@ -508,9 +528,9 @@ const T = {
   "ru": "Языки"
  },
  "langs": {
-  "kk": "Қазақ (ана тілі), орыс, ағылшын.",
-  "en": "Kazakh (native), Russian, English.",
-  "ru": "Казахский (родной), русский, английский."
+  "kk": "Қазақ (ана тілі), орыс (C2), өзбек (A2), ағылшын (A1).",
+  "en": "Kazakh (native), Russian (C2), Uzbek (A2), English (A1).",
+  "ru": "Казахский (родной), русский (C2), узбекский (A2), английский (A1)."
  },
  "skills": {
   "kk": "Кәсіби дағдылар",
@@ -538,9 +558,9 @@ const T = {
   "ru": "<b>Данные:</b> создание корпусов, OCR, нормализация, QA-аннотирование; EM, F1, P@k, nDCG, MRR."
  },
  "k5": {
-  "kk": "<b>Құралдар:</b> Python, Hugging Face, Firebase, Google Cloud Run, веб-платформалар.",
-  "en": "<b>Tools:</b> Python, Hugging Face, Firebase, Google Cloud Run, web platforms.",
-  "ru": "<b>Инструменты:</b> Python, Hugging Face, Firebase, Google Cloud Run, веб-платформы."
+  "kk": "<b>Бағдарламалау:</b> Python, PyTorch, Hugging Face, FastAPI, FAISS, React.js, Next.js, C++, Delphi.",
+  "en": "<b>Programming:</b> Python, PyTorch, Hugging Face, FastAPI, FAISS, React.js, Next.js, C++, Delphi.",
+  "ru": "<b>Программирование:</b> Python, PyTorch, Hugging Face, FastAPI, FAISS, React.js, Next.js, C++, Delphi."
  },
  "h_games": {
   "kk": "Ойындар",
