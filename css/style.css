@@ -230,3 +230,5 @@ nav a { margin-left: 12px; font-size: 13.5px; }
 .intl .when { display: inline-block; font-size: 13px; font-weight: 600; color: var(--gold); background: rgba(251,191,36,.1); border: 1px solid rgba(251,191,36,.3); border-radius: 999px; padding: 3px 10px; margin-bottom: 10px; }
 nav { white-space: nowrap; }
 @media (min-width: 1301px) and (max-width: 1560px) { nav a[href="#news"], nav a[href="#copyright"] { display: none; } }
+
+.game .btn{margin-top:14px;display:inline-block;}

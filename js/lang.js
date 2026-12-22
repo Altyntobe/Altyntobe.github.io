@@ -1,6 +1,11 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "play": {
+  "kk": "Ойнау",
+  "en": "Play",
+  "ru": "Играть"
+ },
  "in2t": {"kk": "Үндістан, Нью-Дели", "en": "India, New Delhi", "ru": "Индия, Нью-Дели"},
  "in2": {"kk": "C-DAC (Centre for Development of Advanced Computing). «Augmented & Virtual Reality» бағдарламасы.", "en": "C-DAC (Centre for Development of Advanced Computing). Augmented & Virtual Reality programme.", "ru": "C-DAC (Centre for Development of Advanced Computing). Программа «Augmented & Virtual Reality»."},
  "in3t": {"kk": "Түркия, Стамбул", "en": "Türkiye, Istanbul", "ru": "Турция, Стамбул"},
@@ -448,9 +453,9 @@ const T = {
   "ru": "Кроссворд"
  },
  "g2": {
-  "kk": "Қазақ тіліндегі интеллектуалды сөзжұмбақ. Жақында.",
-  "en": "An intelligent Kazakh crossword. Coming soon.",
-  "ru": "Интеллектуальный кроссворд на казахском. Скоро."
+  "kk": "Қазақ тіліндегі интеллектуалды сөзжұмбақ: әр жолы жаңа тор, күннің сөзжұмбағы, өз сөзжұмбағыңызды құрастыру. Сөздікте 2 250 сөз, 20 тақырып.",
+  "en": "An intelligent crossword in Kazakh: a new grid every time, a daily puzzle, and a builder for your own. 2,250 words in 20 themes.",
+  "ru": "Интеллектуальный кроссворд на казахском: каждый раз новая сетка, кроссворд дня и конструктор своего. 2 250 слов, 20 тем."
  },
  "g3t": {
   "kk": "Жаңа ойын",

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Қазақ тіліндегі сөздерді автоматты іріктеу және орналастыру алгоритмдері негізіндегі интеллектуалды сөзжұмбақ ойыны">
+  <meta name="theme-color" content="#0f4c5c">
+  <title>Сөзжұмбақ — қазақ тіліндегі интеллектуалды сөзжұмбақ</title>
+  <meta name="claude:search" content="Қазақ тіліндегі сөзжұмбақ ойыны: әр торды алгоритм сол сәтте құрастырады, ойыншы сұрақтарға жауап беріп, әріптерді торға енгізеді. Тор өлшемі, қиындық деңгейі мен тақырып таңдалады, алгоритм зертханасы мен сөздік бар. Kazakh crossword puzzle generator and game (кроссворд).">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Негізгі мазмұнға өту</a>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Сөзжұмбақ — басты бет">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="3" y="3" width="42" height="42" rx="10" class="bm-bg"/>
+        <path class="bm-orn" d="M24 34c-6 0-10-4-10-9 0-4 3-7 6.5-7 2.8 0 4.5 2 4.5 4.3 0 2-1.4 3.4-3.2 3.4M24 34c6 0 10-4 10-9 0-4-3-7-6.5-7-2.8 0-4.5 2-4.5 4.3 0 2 1.4 3.4 3.2 3.4M24 34v6M24 14V8"/>
+      </svg>
+      <span class="brand-text">Сөз<b>жұмбақ</b></span>
+    </a>
+    <nav class="nav" aria-label="Негізгі мәзір">
+      <a href="#home" data-nav="home">Басты</a>
+      <a href="#create" data-nav="create">Құрастыру</a>
+      <a href="#stats" data-nav="stats">Статистика</a>
+      <a href="#lab" data-nav="lab">Зертхана</a>
+      <a href="#dict" data-nav="dict">Сөздік</a>
+      <a href="#help" data-nav="help">Анықтама</a>
+    </nav>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Түнгі/күндізгі тақырып" title="Тақырыпты ауыстыру">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===================== Басты бет ===================== -->
+    <section class="screen" id="screen-home" aria-labelledby="homeTitle">
+      <div class="hero">
+        <div class="hero-text">
+          <h1 id="homeTitle">Қазақ тіліндегі <span class="accent">интеллектуалды</span> сөзжұмбақ</h1>
+          <p class="lead">Әр сөзжұмбақты жасанды интеллект әдістері — шектеулерді қанағаттандыру, артқа қайту және
+            көпкритерийлі сөз іріктеу — сол сәтте құрастырады. Бір торды екі рет кездестірмейсіз.</p>
+          <p class="hero-meta" id="lexMeta"></p>
+        </div>
+        <div class="hero-demo" aria-hidden="true" id="heroDemo"></div>
+      </div>
+
+      <div class="cards home-cards">
+        <form class="card setup" id="setupForm" aria-labelledby="setupTitle">
+          <h2 id="setupTitle">Жаңа сөзжұмбақ</h2>
+          <fieldset>
+            <legend>Тор өлшемі</legend>
+            <div class="seg" role="radiogroup" aria-label="Тор өлшемі">
+              <label><input type="radio" name="size" value="10"><span>10×10</span></label>
+              <label><input type="radio" name="size" value="13"><span>13×13</span></label>
+              <label><input type="radio" name="size" value="15" checked><span>15×15</span></label>
+              <label><input type="radio" name="size" value="21"><span>21×21</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Қиындық деңгейі</legend>
+            <div class="seg" role="radiogroup" aria-label="Қиындық деңгейі">
+              <label><input type="radio" name="difficulty" value="easy"><span>Жеңіл</span></label>
+              <label><input type="radio" name="difficulty" value="medium" checked><span>Орта</span></label>
+              <label><input type="radio" name="difficulty" value="hard"><span>Қиын</span></label>
+            </div>
+          </fieldset>
+          <label class="field">
+            <span>Тақырып</span>
+            <select name="theme" id="themeSelect">
+              <option value="">Барлық тақырып</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" name="themeOnly" id="themeOnly"> Тек таңдалған тақырыптың сөздері</label>
+          <button class="btn primary big" type="submit">Бастау</button>
+        </form>
+
+        <div class="card daily" id="dailyCard">
+          <h2>Күннің сөзжұмбағы</h2>
+          <p class="muted" id="dailyInfo">Бүгінгі тапсырма барлық ойыншыға бірдей.</p>
+          <div class="daily-stats" id="dailyStats"></div>
+          <button class="btn big" type="button" id="dailyBtn">Ойнау</button>
+        </div>
+
+        <div class="card resume hidden" id="resumeCard">
+          <h2>Аяқталмаған ойын</h2>
+          <p class="muted" id="resumeInfo"></p>
+          <button class="btn big" type="button" id="resumeBtn">Жалғастыру</button>
+        </div>
+
+        <div class="card review" id="reviewCard">
+          <h2>Қайталау</h2>
+          <p class="muted" id="reviewInfo">Сөзжұмбақ шешкен сайын қиналған сөздеріңіз осында жиналады.</p>
+          <div class="daily-stats" id="reviewStats"></div>
+          <button class="btn big" type="button" id="reviewBtn">Қайталау сөзжұмбағы</button>
+        </div>
+
+        <form class="card join" id="joinForm" aria-labelledby="joinTitle">
+          <h2 id="joinTitle">Кодпен ашу</h2>
+          <p class="muted small" id="joinInfo">Мұғалім берген 6 таңбалы сынып кодын, досыңыз жіберген сөзжұмбақ кодын не сілтемесін қойыңыз.</p>
+          <label class="field"><span>Код не сілтеме</span><input id="joinCode" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Мысалы: K7M2QX" maxlength="70000"></label>
+          <button class="btn big" type="submit">Ашу</button>
+        </form>
+
+        <div class="card teacher" id="teacherCard">
+          <h2>Мұғалімге</h2>
+          <p class="muted">Кез келген пәннің сөздері мен анықтамаларын жазыңыз — бағдарлама оларды торға өзі орналастырады. Басып шығаруға, сілтемемен жіберуге, сыныпқа кодпен таратуға болады.</p>
+          <a class="btn big" href="#create">Өз сөзжұмбағыңды құрастыр</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Құрастыру (мұғалім режимі) ===================== -->
+    <section class="screen" id="screen-create" aria-labelledby="createTitle">
+      <h1 id="createTitle">Өз сөзжұмбағыңды құрастыр</h1>
+      <p class="lead small">Әр жолға бір сөз жазыңыз: <b>сөз — анықтама</b>. Бағдарлама сөздерді қиылыстыра отырып, ең ықшам торға өзі
+        орналастырады. Анықтамасын жазбасаңыз, сөз ойын сөздігінде болса, анықтамасы өзі қойылады.</p>
+      <div class="create-layout">
+        <div class="card create-form">
+          <label class="field"><span>Атауы</span><input id="cTitle" type="text" maxlength="80" placeholder="Мысалы: Информатика терминдері, 7-сынып"></label>
+          <label class="field"><span>Сөздер мен анықтамалар</span>
+            <textarea id="cText" rows="14" spellcheck="false" placeholder="алгоритм — Есепті шешуге арналған әрекеттердің реті&#10;процессор — Компьютердің есептеу құрылғысы&#10;монитор — Ақпаратты көрсететін экран&#10;пернетақта"></textarea></label>
+          <div id="cParse" class="parse-summary" aria-live="polite"></div>
+          <div class="row-actions">
+            <button class="btn sm" type="button" id="cExample">Мысал</button>
+            <button class="btn sm" type="button" id="cFillAuto" hidden>Сөздік анықтамаларын мәтінге қою</button>
+            <button class="btn sm" type="button" id="cSuggest" hidden>ЖИ ұсынысы</button>
+          </div>
+          <div class="row-actions bank-add">
+            <select id="cTheme" aria-label="Тақырып"></select>
+            <select id="cCount" aria-label="Сөз саны"><option>5</option><option selected>10</option><option>15</option><option>20</option></select>
+            <button class="btn sm" type="button" id="cAddBank">Сөздіктен қосу</button>
+          </div>
+          <div class="row-actions">
+            <select id="cLists" aria-label="Сақталған тізімдер"></select>
+            <button class="btn sm ghost" type="button" id="cDelList" disabled>Өшіру</button>
+            <button class="btn sm" type="button" id="cSaveList">Тізімді сақтау</button>
+            <label class="btn sm ghost file-btn">Файлдан ашу<input id="cOpenFile" type="file" accept=".json,application/json"></label>
+          </div>
+          <button class="btn primary big" type="button" id="cBuild">Құрастыру</button>
+        </div>
+        <div class="card create-result hidden" id="cResult">
+          <h2>Дайын сөзжұмбақ</h2>
+          <div id="cSummary"></div>
+          <div id="cPreview" class="preview-wrap"></div>
+          <div class="row-actions">
+            <button class="btn primary" type="button" id="cPlay">Ойнау</button>
+            <button class="btn" type="button" id="cShare">Бөлісу</button>
+            <button class="btn" type="button" id="cRoom" hidden>Сыныпқа тарату</button>
+            <button class="btn" type="button" id="cPrint">Басып шығару</button>
+            <label class="check"><input type="checkbox" id="cPrintAns"> жауаптарымен</label>
+          </div>
+          <div class="row-actions">
+            <button class="btn sm ghost" type="button" id="cRebuild">Басқа нұсқа</button>
+            <button class="btn sm ghost" type="button" id="cFile">Файлға сақтау</button>
+          </div>
+        </div>
+      </div>
+      <div class="card hidden" id="cRoomsCard">
+        <h2>Сыныпқа таратылған сөзжұмбақтар</h2>
+        <ul class="rooms" id="cRooms"></ul>
+      </div>
+    </section>
+
+    <!-- ===================== Ойын ===================== -->
+    <section class="screen" id="screen-game" aria-label="Ойын">
+      <div class="game-bar">
+        <div class="game-meta" id="gameMeta"></div>
+        <div class="game-tools">
+          <span class="timer" id="timer" aria-live="off">00:00</span>
+          <button class="btn sm" type="button" id="pauseBtn" aria-pressed="false">Кідірту</button>
+          <div class="menu">
+            <button class="btn sm" type="button" data-menu="checkMenu" aria-haspopup="true" aria-expanded="false">Тексеру</button>
+            <div class="menu-list" id="checkMenu" role="menu">
+              <button type="button" role="menuitem" data-act="check-cell">Әріпті тексеру</button>
+              <button type="button" role="menuitem" data-act="check-word">Сөзді тексеру</button>
+              <button type="button" role="menuitem" data-act="check-all">Барлығын тексеру</button>
+            </div>
+          </div>
+          <div class="menu">
+            <button class="btn sm" type="button" data-menu="revealMenu" aria-haspopup="true" aria-expanded="false">Көмек</button>
+            <div class="menu-list" id="revealMenu" role="menu">
+              <button type="button" role="menuitem" data-act="reveal-cell">Әріпті ашу</button>
+              <button type="button" role="menuitem" data-act="reveal-word">Сөзді ашу</button>
+              <button type="button" role="menuitem" data-act="reveal-all">Шешімді көрсету</button>
+            </div>
+          </div>
+          <div class="menu">
+            <button class="btn sm ghost" type="button" data-menu="moreMenu" aria-haspopup="true" aria-expanded="false" aria-label="Қосымша">⋯</button>
+            <div class="menu-list right" id="moreMenu" role="menu">
+              <button type="button" role="menuitem" data-act="keyboard">Экрандағы пернетақта</button>
+              <button type="button" role="menuitem" data-act="clear">Торды тазалау</button>
+              <button type="button" role="menuitem" data-act="share">Досқа жіберу</button>
+              <button type="button" role="menuitem" data-act="print">Басып шығару</button>
+              <button type="button" role="menuitem" data-act="export">JSON файлға сақтау</button>
+              <button type="button" role="menuitem" data-act="new">Жаңа сөзжұмбақ</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-layout">
+        <div class="board-wrap">
+          <div class="clue-bar" id="clueBar" aria-live="polite">
+            <button class="clue-nav" type="button" id="prevClue" aria-label="Алдыңғы сұрақ">‹</button>
+            <div class="clue-bar-text"><b id="clueBarNum"></b> <span id="clueBarText">Ұяшықты таңдаңыз</span></div>
+            <button class="clue-nav flag" type="button" id="flagClue" aria-pressed="false" aria-label="Анықтама қате болса, белгілеу" title="Анықтама қате болса, белгілеу">⚑</button>
+            <button class="clue-nav" type="button" id="nextClue" aria-label="Келесі сұрақ">›</button>
+          </div>
+          <div class="board" id="board" role="grid" aria-label="Сөзжұмбақ торы"></div>
+          <input class="typer" id="typer" type="text" inputmode="none" autocomplete="off" autocorrect="off"
+            autocapitalize="off" spellcheck="false" aria-label="Әріп енгізу" tabindex="-1">
+          <div class="pause-cover hidden" id="pauseCover">
+            <p>Ойын кідіртілді</p>
+            <button class="btn primary" type="button" id="resumePause">Жалғастыру</button>
+          </div>
+        </div>
+        <aside class="clues" aria-label="Сұрақтар">
+          <div class="clue-col">
+            <h3>Көлденеңінен</h3>
+            <ol id="cluesAcross"></ol>
+          </div>
+          <div class="clue-col">
+            <h3>Тігінен</h3>
+            <ol id="cluesDown"></ol>
+          </div>
+        </aside>
+      </div>
+      <div class="kbd" id="keyboard" aria-label="Қазақ әріптерінің пернетақтасы"></div>
+    </section>
+
+    <!-- ===================== Статистика ===================== -->
+    <section class="screen" id="screen-stats" aria-labelledby="statsTitle">
+      <h1 id="statsTitle">Статистика</h1>
+      <div class="kpis" id="kpis"></div>
+      <div class="card" id="vocabCard">
+        <h2>Сөздік қорым</h2>
+        <p class="muted small">Бағдарлама әр сөздің қалай табылғанын есте сақтайды. Көмексіз табылған сөз сирек, қиналған сөз жиі
+          қайталанады (1, 3, 7, 16, 35 күннен кейін). Бірнеше рет қатесіз табылған сөз меңгерілген болып саналады.</p>
+        <div class="kpis small" id="vocabKpis"></div>
+        <div class="vocab-bar" id="vocabBar" aria-hidden="true"></div>
+        <p class="muted small" id="vocabDue"></p>
+        <button class="btn" type="button" id="vocabReview">Қайталау сөзжұмбағы</button>
+      </div>
+      <div class="card">
+        <h2>Жетістіктер <span class="muted small" id="achCount"></span></h2>
+        <div class="badges" id="badges"></div>
+      </div>
+      <div class="card">
+        <h2>Ең үздік уақыт</h2>
+        <div class="table-wrap"><table class="tbl" id="bestTable"></table></div>
+      </div>
+      <div class="card">
+        <h2>Рейтинг <span class="muted small" id="lbNote"></span></h2>
+        <div class="seg small" id="lbFilter"></div>
+        <div class="table-wrap"><table class="tbl" id="lbTable"></table></div>
+      </div>
+      <div class="card">
+        <h2>Соңғы ойындар</h2>
+        <div class="table-wrap"><table class="tbl" id="historyTable"></table></div>
+        <button class="btn sm ghost" type="button" id="resetStats">Статистиканы тазалау</button>
+      </div>
+    </section>
+
+    <!-- ===================== Алгоритм зертханасы ===================== -->
+    <section class="screen" id="screen-lab" aria-labelledby="labTitle">
+      <h1 id="labTitle">Алгоритм зертханасы</h1>
+      <p class="lead small">Генератордың жұмысын бақылау: сөз іріктеу ұпайлары, орналастыру реті, іздеу
+        стратегияларын салыстыру. Зерттеу бөлімі мен мақаладағы эксперименттердің интерактивті нұсқасы.</p>
+      <form class="card lab-form" id="labForm">
+        <div class="lab-grid">
+          <label class="field"><span>Тор</span>
+            <select name="size"><option>10</option><option>13</option><option selected>15</option><option>21</option></select></label>
+          <label class="field"><span>Деңгей</span>
+            <select name="difficulty"><option value="easy">Жеңіл</option><option value="medium" selected>Орта</option><option value="hard">Қиын</option></select></label>
+          <label class="field"><span>Тақырып</span><select name="theme" id="labTheme"><option value="">Барлығы</option></select></label>
+          <label class="field"><span>Seed</span><input name="seed" type="text" value="42" inputmode="numeric" maxlength="20"></label>
+          <label class="field"><span>Іздеу әдісі</span>
+            <select name="method"><option value="csp" selected>CSP + артқа қайту</option><option value="anneal">Имитациялық күйдіру</option></select></label>
+          <label class="field"><span>Зәкір таңдау</span>
+            <select name="anchor">
+              <option value="mrv" selected>MRV — ең көп шектелген</option>
+              <option value="max">Ең көп мүмкіндікті</option>
+              <option value="random">Кездейсоқ</option>
+              <option value="order">Жол бойымен</option>
+            </select></label>
+          <label class="field"><span>Мән реті</span>
+            <select name="value"><option value="score" selected>Эвристикалық ұпай</option><option value="random">Кездейсоқ</option></select></label>
+          <label class="field"><span>Маска индексі</span>
+            <select name="index"><option value="bitset" selected>Позициялық битсет</option><option value="trie">Префикс ағашы (trie)</option><option value="scan">Толық қарап шығу</option></select></label>
+          <label class="field"><span>Мақсатты тығыздық</span>
+            <select name="density"><option value="0.5">50 %</option><option value="0.55">55 %</option><option value="0.6" selected>60 %</option><option value="0.63">63 %</option></select></label>
+          <label class="check"><input type="checkbox" name="backtrack" checked> Артқа қайту</label>
+          <label class="check"><input type="checkbox" name="restarts" checked> Қайта бастау</label>
+        </div>
+        <div class="lab-actions">
+          <button class="btn primary" type="submit">Генерациялау</button>
+          <button class="btn" type="button" id="labAnimate">Қадамдап көрсету</button>
+          <button class="btn" type="button" id="labCompare">Стратегияларды салыстыру</button>
+          <button class="btn ghost" type="button" id="labPlay" disabled>Осы торды ойнау</button>
+        </div>
+      </form>
+      <div class="lab-out">
+        <div class="card"><h2>Нәтиже</h2><div class="lab-board" id="labBoard"></div><div class="kv" id="labStats"></div></div>
+        <div class="card"><h2>Сөз іріктеу: ең жоғары ұпайлы сөздер</h2><div class="table-wrap"><table class="tbl small" id="labSelect"></table></div></div>
+      </div>
+      <div class="card hidden" id="labCompareCard">
+        <h2>Стратегияларды салыстыру</h2>
+        <p class="muted small" id="labCompareNote"></p>
+        <div class="table-wrap"><table class="tbl" id="labCompareTable"></table></div>
+      </div>
+    </section>
+
+    <!-- ===================== Сөздік ===================== -->
+    <section class="screen" id="screen-dict" aria-labelledby="dictTitle">
+      <h1 id="dictTitle">Сөздік</h1>
+      <div class="kpis" id="dictKpis"></div>
+      <div class="card">
+        <div class="dict-filters">
+          <label class="field grow"><span>Іздеу</span><input id="dictSearch" type="search" placeholder="Сөз не маска: қ?р?қ" autocomplete="off"></label>
+          <label class="field"><span>Тақырып</span><select id="dictTheme"><option value="">Барлығы</option></select></label>
+          <label class="field"><span>Деңгей</span><select id="dictLevel"><option value="">Барлығы</option><option value="1">1 — жеңіл</option><option value="2">2 — орта</option><option value="3">3 — қиын</option></select></label>
+        </div>
+        <div class="dict-flags">
+          <label class="check"><input type="checkbox" id="dictFlagged"> <span id="dictFlaggedLabel">Ойында белгіленген анықтамалар</span></label>
+          <button class="btn sm" type="button" id="dictCopyFlags">Белгіленгендерді көшіру</button>
+        </div>
+        <p class="muted small" id="dictCount"></p>
+        <div class="table-wrap"><table class="tbl" id="dictTable"></table></div>
+        <div class="pager" id="dictPager"></div>
+      </div>
+    </section>
+
+    <!-- ===================== Анықтама ===================== -->
+    <section class="screen" id="screen-help" aria-labelledby="helpTitle">
+      <h1 id="helpTitle">Анықтама</h1>
+      <div class="cards">
+        <div class="card">
+          <h2>Ойын ережесі</h2>
+          <ul class="list">
+            <li>Сұрақтың жауабын торға енгізіңіз: көлденең сөздер солдан оңға, тік сөздер жоғарыдан төмен жазылады.</li>
+            <li>Қиылысатын ұяшықтағы әріп екі сөзге ортақ — бір сөзді тапсаңыз, екіншісіне кілт болады.</li>
+            <li>«Тексеру» қате әріптерді қызылмен белгілейді, «Көмек» әріпті не сөзді ашады — көмек ұпайды азайтады.</li>
+            <li>Ойын өздігінен сақталады: бетті жапсаңыз да, келесі жолы жалғастыра аласыз.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Пернетақта</h2>
+          <ul class="list">
+            <li><kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> — ұяшықтар арасында жылжу</li>
+            <li><kbd>Бос орын</kbd> не ұяшықты қайта басу — бағытты ауыстыру</li>
+            <li><kbd>Enter</kbd> / <kbd>Tab</kbd> — келесі сұрақ, <kbd>Shift</kbd>+<kbd>Tab</kbd> — алдыңғы</li>
+            <li><kbd>Backspace</kbd> — әріпті өшіру, <kbd>Delete</kbd> — ұяшықты тазалау</li>
+            <li><kbd>Home</kbd> / <kbd>End</kbd> — сөздің басына / соңына өту</li>
+            <li>Қазақ әріптерін экрандағы пернетақтадан теруге болады; орыс тіліндегі пернетақта да жұмыс істейді.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Мұғалім мен сынып</h2>
+          <ul class="list">
+            <li><b>Құрастыру.</b> «Құрастыру» бетіне әр жолға «сөз — анықтама» жазыңыз: кез келген пәннің терминдерінен сөзжұмбақ шығады. Анықтамасы жоқ сөзге ойын сөздігіндегі анықтама қойылады.</li>
+            <li><b>Тарату.</b> Дайын сөзжұмбақты басып шығаруға (жауаптар парағымен), сілтемемен не кодпен жіберуге, файлға сақтауға болады.</li>
+            <li><b>Сынып.</b> Бағдарлама серверде ашылса, «Сыныпқа тарату» 6 таңбалы код береді. Оқушылар кодпен кіреді, мұғалім әр оқушының уақыты мен ұпайын бір кестеден көреді.</li>
+            <li><b>ЖИ көмекшісі.</b> Серверге тілдік модель бапталса, анықтамасы жоқ сөзге анықтама ұсынылады. Соңғы шешімді мұғалім қабылдайды.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Оқушыға бейімделу</h2>
+          <ul class="list">
+            <li>Бағдарлама әр сөздің қалай табылғанын есте сақтайды: көмексіз әрі қатесіз табылды ма, әлде әрпі ашылды не тексеруде қате шықты ма.</li>
+            <li>Қиналған сөз келесі сөзжұмбақтарда қайта шығады, ал оңай табылған сөз сирек қайталанады (1, 3, 7, 16, 35 күннен кейін) — бұл аралықпен қайталау әдісі.</li>
+            <li>«Қайталау сөзжұмбағы» тек қайталау мерзімі келген сөздерден құрылады. Сөздік қорыңыздың өсуін «Статистика» бетінен көресіз.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Жүйе қалай жұмыс істейді</h2>
+          <ol class="list">
+            <li><b>Сөздік қор.</b> Кафедраның 42 568 жазбалы лемма сөздігі тазартылды (латын әріптері түзетілді, қайталау біріктірілді) және Apertium-kaz ашық лексиконымен салыстырылды.</li>
+            <li><b>Сөз іріктеу.</b> Әр сөзге қиындыққа сәйкестік, тақырып, қиылысу көрсеткіші және ұзындық бойынша ұпай беріледі.</li>
+            <li><b>Орналастыру.</b> Тор шектеулерді қанағаттандыру есебі ретінде шешіледі: ең көп шектелген орын (MRV) бірінші толтырылады, маска бойынша іздеу позициялық битсет индексімен жүреді, тығырықта артқа қайту орындалады.</li>
+            <li><b>Тексеру.</b> Әр тор тәуелсіз тексергіштен өтеді: мағынасыз әріп тізбегі, қайталанған сөз, байланыспаған бөлік болмауы тиіс.</li>
+            <li><b>Бейімделу.</b> Сөз іріктеу ұпайына ойыншының жеке прогресі қосылады: қайталау мерзімі келген сөз жоғары, меңгерілген сөз төмен ұпай алады.</li>
+          </ol>
+        </div>
+        <div class="card about">
+          <h2>Жоба туралы</h2>
+          <p>Қ. Құлажанов атындағы Қазақ технология және бизнес университеті, «IT» кафедрасы.<br>
+            6B06114 — Ақпараттық жүйелер, кейс-жоба, 2026–2027 оқу жылы.</p>
+          <p><b>Тақырыбы:</b> Қазақ тіліндегі сөздерді автоматты іріктеу және орналастыру алгоритмдері негізінде интеллектуалды сөзжұмбақ ойынын әзірлеу.</p>
+          <p><b>Орындағандар:</b> Ғалымжанов Әлішер Рүстемұлы, Бекмырза Берік Серікұлы.<br>
+            <b>Ғылыми жетекші:</b> Ергеш Манас Жантуғанұлы.</p>
+          <p class="muted small" id="aboutVersion"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+  <div class="busy hidden" id="busy" role="status" aria-live="polite"><div class="spinner"></div><p id="busyText">Сөзжұмбақ құрастырылып жатыр…</p></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="print-area" id="printArea" aria-hidden="true"></div>
+
+  <script src="data/sozdik.js"></script>
+  <script src="js/core/alphabet.js"></script>
+  <script src="js/core/rng.js"></script>
+  <script src="js/core/trie.js"></script>
+  <script src="js/core/pattern-index.js"></script>
+  <script src="js/core/lexicon.js"></script>
+  <script src="js/core/grid.js"></script>
+  <script src="js/core/selector.js"></script>
+  <script src="js/core/generator.js"></script>
+  <script src="js/core/annealing.js"></script>
+  <script src="js/core/validator.js"></script>
+  <script src="js/core/game-state.js"></script>
+  <script src="js/core/daily.js"></script>
+  <script src="js/core/learner.js"></script>
+  <script src="js/core/custom.js"></script>
+  <script src="js/ui/store.js"></script>
+  <script src="js/ui/fx.js"></script>
+  <script src="js/ui/share.js"></script>
+  <script src="js/ui/achievements.js"></script>
+  <script src="js/ui/keyboard.js"></script>
+  <script src="js/ui/game.js"></script>
+  <script src="js/ui/screens.js"></script>
+  <script src="js/ui/create.js"></script>
+  <script src="js/ui/lab.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

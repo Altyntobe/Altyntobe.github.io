@@ -1,0 +1,10 @@
+{
+  "name": "Сөзжұмбақ — қазақ тіліндегі интеллектуалды сөзжұмбақ",
+  "short_name": "Сөзжұмбақ",
+  "lang": "kk",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#0f4c5c",
+  "icons": [{ "src": "img/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
