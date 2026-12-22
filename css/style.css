@@ -277,3 +277,4 @@ footer { padding: 26px 40px; font-size: 13.5px; color: var(--muted); border-top:
   .hero-inner { grid-template-columns: 1fr; }
   .kg { max-width: 360px; width: 100%; margin: 8px auto 0; }
 }
+#about .grid.two { align-items: start; }
