@@ -26,11 +26,6 @@ const T = {
   "en": "Software engineer — L.N. Gumilyov Eurasian National University",
   "ru": "Инженер-программист — ЕНУ им. Л.Н. Гумилева"
  },
- "w12": {
-  "kk": "Жұмысшы — «Қазақдорстрой» ЖШС, «Жасыл ел» бағдарламасы",
-  "en": "Worker — Kazakhdorstroy LLP, “Zhasyl El” programme",
-  "ru": "Рабочий — ТОО «Казахдорстрой», программа «Жасыл ел»"
- },
  "kg0": {
   "kk": "Қазақ тілі",
   "en": "Kazakh",
