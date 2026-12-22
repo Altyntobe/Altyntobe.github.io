@@ -136,3 +136,16 @@ body.it-product {
 /* Сол жақ панельдегі атқа белгі қойылмайды */
 .it-editor .side h2::before, .it-terminal .side h2::before { content: none; }
 .it-editor .side h2, .it-terminal .side h2 { font-family: var(--sans); letter-spacing: -.3px; font-size: 22px; }
+
+/* Бүкіл сайт: Times New Roman (жоқ құрылғыда — сол өлшемдегі Tinos) */
+:root, body.it-editor, body.it-terminal, body.it-product {
+  --tnr: 'Times New Roman', Tinos, Times, serif;
+  --sans: var(--tnr); --serif: var(--tnr);
+}
+body, button, input, .lang button, .it-editor .tag, .it-editor .side-role, .it-editor h2, .it-editor .group,
+.it-editor .stat b, .it-editor .chips span, .it-editor .side h2, .it-editor .intl .flag { font-family: var(--tnr); }
+.it-editor .tag { letter-spacing: 1px; font-size: 13.5px; }
+.it-editor .hero h1 { letter-spacing: -1px; }
+.it-editor h2 { letter-spacing: 0; }
+/* Код терезесі ғана моноширинді қалады */
+.code-card, .cc-bar { font-family: var(--mono); }
