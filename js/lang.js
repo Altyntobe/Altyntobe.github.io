@@ -1,6 +1,51 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "kg0": {
+  "kk": "Қазақ тілі",
+  "en": "Kazakh",
+  "ru": "Казахский язык"
+ },
+ "kg1": {
+  "kk": "NLP",
+  "en": "NLP",
+  "ru": "NLP"
+ },
+ "kg2": {
+  "kk": "Онтология",
+  "en": "Ontology",
+  "ru": "Онтология"
+ },
+ "kg3": {
+  "kk": "Білім графы",
+  "en": "Knowledge graph",
+  "ru": "Граф знаний"
+ },
+ "kg4": {
+  "kk": "Сұрақ-жауап",
+  "en": "Question answering",
+  "ru": "Вопрос-ответ"
+ },
+ "kg5": {
+  "kk": "RAG",
+  "en": "RAG",
+  "ru": "RAG"
+ },
+ "kg6": {
+  "kk": "KazBERT",
+  "en": "KazBERT",
+  "ru": "KazBERT"
+ },
+ "kg7": {
+  "kk": "Білім беру",
+  "en": "Education",
+  "ru": "Образование"
+ },
+ "kg_cap": {
+  "kk": "Зерттеу бағыттары",
+  "en": "Research areas",
+  "ru": "Направления исследований"
+ },
  "w6": {
   "kk": "Рецензент — Astana IT University",
   "en": "Reviewer — Astana IT University",
