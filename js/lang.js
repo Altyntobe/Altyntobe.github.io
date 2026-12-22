@@ -1,6 +1,11 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "w6": {
+  "kk": "Рецензент — Astana IT University",
+  "en": "Reviewer — Astana IT University",
+  "ru": "Рецензент — Astana IT University"
+ },
  "w4": {
   "kk": "Оқытушы, техник-бағдарламашы — Жоғары сауда-экономикалық колледжі, Астана",
   "en": "Lecturer and technician-programmer — Higher College of Trade and Economics, Astana",
