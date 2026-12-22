@@ -259,22 +259,19 @@ footer { padding: 26px 40px; font-size: 13.5px; color: var(--muted); border-top:
 .timeline li.past { color: var(--muted); }
 .timeline li.past::before { background: #b9b2a2; }
 
-/* ---------- Басты блок: зерттеу бағыттарының білім графы ---------- */
-.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 32px; align-items: center; }
-.kg { margin: 0; }
-.kg svg { width: 100%; height: auto; display: block; overflow: visible; }
-.kg .edges line { stroke: #bfb6a2; stroke-width: 1.4; }
-.kg .edges line.flow { stroke: var(--accent); stroke-width: 1.6; stroke-dasharray: 4 7; animation: kgflow 2.6s linear infinite; opacity: .75; }
-.kg .node circle { fill: var(--surface); stroke: var(--accent); stroke-width: 2.5; }
-.kg .node.hub circle { fill: var(--gold); stroke: #fff; stroke-width: 4; filter: drop-shadow(0 6px 14px rgba(176,128,42,.35)); }
-.kg .node text { font: 500 16px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
-.kg .node.hub text { font: 600 19px var(--serif); }
-.kg figcaption { text-align: center; margin-top: 6px; font-size: 11.5px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; color: var(--muted); }
-@keyframes kgflow { to { stroke-dashoffset: -22; } }
-@media (prefers-reduced-motion: reduce) { .kg .edges line.flow { animation: none; } }
-@media (max-width: 1200px) and (min-width: 1101px) { .hero-inner { grid-template-columns: minmax(0,1fr) 280px; } }
-@media (max-width: 900px) {
+/* ---------- Басты блок: зерттеу бағыттары ---------- */
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 44px; align-items: start; }
+.research { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--ink); border-radius: 4px 4px var(--radius) var(--radius); padding: 22px 24px 8px; margin-top: 6px; }
+.rd-h { font-size: 11.5px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+.research ol { list-style: none; }
+.research li { display: grid; grid-template-columns: 34px 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+.research li:first-child { border-top: 0; }
+.rd-n { font: 600 15px var(--serif); color: var(--gold); padding-top: 2px; }
+.research h3 { font: 600 17px/1.3 var(--serif); margin-bottom: 5px; }
+.research p { font-size: 13.5px; line-height: 1.55; color: #4a5468; }
+.rd-v { display: inline-block; margin-top: 8px; font-size: 11.5px; font-weight: 600; color: var(--accent); letter-spacing: .3px; }
+@media (max-width: 1240px) and (min-width: 1101px) { .hero-inner { grid-template-columns: minmax(0,1fr) 310px; gap: 32px; } }
+@media (max-width: 960px) {
   .hero-inner { grid-template-columns: 1fr; }
-  .kg { max-width: 360px; width: 100%; margin: 8px auto 0; }
+  .research { margin-top: 34px; }
 }
-#about .grid.two { align-items: start; }

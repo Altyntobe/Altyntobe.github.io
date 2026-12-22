@@ -1,6 +1,41 @@
 // Тіл ауыстырғыш: қазақша / English / русский
 // Жаңа мәтін қосу үшін: HTML-де data-i18n="кілт" жазып, төмендегі T ішіне үш тілде аудармасын қосыңыз.
 const T = {
+ "rd2v": {
+  "kk": "Вестник АУЭС 2025",
+  "en": "Bulletin of AUES 2025",
+  "ru": "Вестник АУЭС 2025"
+ },
+ "rd1": {
+  "kk": "Қазақ тіліндегі сұрақ-жауап жүйелері",
+  "en": "Question answering for Kazakh",
+  "ru": "Вопросно-ответные системы на казахском"
+ },
+ "rd1d": {
+  "kk": "Онтологиямен байытылған гибридті Span-QA моделі және EduRAG-TutorKZ",
+  "en": "Hybrid Span-QA with ontology enrichment; EduRAG-TutorKZ",
+  "ru": "Гибридная Span-QA модель с онтологией; EduRAG-TutorKZ"
+ },
+ "rd2": {
+  "kk": "Онтологиялар және білім базалары",
+  "en": "Ontologies and knowledge bases",
+  "ru": "Онтологии и базы знаний"
+ },
+ "rd2d": {
+  "kk": "KAZHISTEDU: «Қазақстан тарихы» корпусы, онтологиясы мен тезаурусы",
+  "en": "KAZHISTEDU: “History of Kazakhstan” corpus, ontology and thesaurus",
+  "ru": "KAZHISTEDU: корпус, онтология и тезаурус «Истории Казахстана»"
+ },
+ "rd3": {
+  "kk": "Қазақ мәтіндерін талдау",
+  "en": "Kazakh text analysis",
+  "ru": "Анализ казахских текстов"
+ },
+ "rd3d": {
+  "kk": "Тоналдылықты талдау, морфологиялық талдау және құжаттарды жіктеу",
+  "en": "Sentiment analysis, morphological analysis and document classification",
+  "ru": "Анализ тональности, морфологический анализ и классификация документов"
+ },
  "q4": {
   "kk": "— «Консалтинг Софт» ЖШС, Астана",
   "en": "— Consulting Soft LLP, Astana",
@@ -70,46 +105,6 @@ const T = {
   "kk": "Инженер-бағдарламашы — Л.Н. Гумилев атындағы ЕҰУ",
   "en": "Software engineer — L.N. Gumilyov Eurasian National University",
   "ru": "Инженер-программист — ЕНУ им. Л.Н. Гумилева"
- },
- "kg0": {
-  "kk": "Қазақ тілі",
-  "en": "Kazakh",
-  "ru": "Казахский язык"
- },
- "kg1": {
-  "kk": "NLP",
-  "en": "NLP",
-  "ru": "NLP"
- },
- "kg2": {
-  "kk": "Онтология",
-  "en": "Ontology",
-  "ru": "Онтология"
- },
- "kg3": {
-  "kk": "Білім графы",
-  "en": "Knowledge graph",
-  "ru": "Граф знаний"
- },
- "kg4": {
-  "kk": "Сұрақ-жауап",
-  "en": "Question answering",
-  "ru": "Вопрос-ответ"
- },
- "kg5": {
-  "kk": "RAG",
-  "en": "RAG",
-  "ru": "RAG"
- },
- "kg6": {
-  "kk": "KazBERT",
-  "en": "KazBERT",
-  "ru": "KazBERT"
- },
- "kg7": {
-  "kk": "Білім беру",
-  "en": "Education",
-  "ru": "Образование"
  },
  "kg_cap": {
   "kk": "Зерттеу бағыттары",
