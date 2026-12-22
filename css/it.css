@@ -1,0 +1,138 @@
+/* =========================================================
+   IT стилі. Үш нұсқа: body класы арқылы ауысады
+   it-editor  — код редакторы (қараңғы)
+   it-terminal — терминал (қара, жасыл)
+   it-product — жарық, заманауи IT өнім стилі
+   ========================================================= */
+:root { --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace; }
+
+/* Басты блок: мәтін + код карточкасы */
+.hero-inner { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 40px; align-items: center; }
+.code-card { margin: 0; border-radius: 12px; overflow: hidden; font: 13.5px/1.7 var(--mono); }
+.cc-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; font: 12px var(--mono); }
+.cc-bar i { width: 11px; height: 11px; border-radius: 50%; display: block; }
+.cc-bar i:nth-child(1) { background: #ff5f57; }
+.cc-bar i:nth-child(2) { background: #febc2e; }
+.cc-bar i:nth-child(3) { background: #28c840; }
+.cc-bar span { margin-left: 8px; opacity: .7; }
+.code-card pre { margin: 0; padding: 18px 20px 20px; overflow-x: auto; }
+.code-card code { font: inherit; }
+@media (max-width: 1240px) and (min-width: 1101px) { .hero-inner { grid-template-columns: minmax(0,1fr) 350px; gap: 28px; } .code-card { font-size: 12px; } }
+@media (max-width: 960px) { .hero-inner { grid-template-columns: 1fr; } .code-card { margin-top: 30px; font-size: 12.5px; } }
+
+/* ================= 1. Код редакторы ================= */
+body.it-editor {
+  --paper: #0d1117; --surface: #161b22; --ink: #e6edf3; --muted: #8b949e; --line: #262d36;
+  --accent: #58a6ff; --accent-soft: rgba(88,166,255,.12); --gold: #e3b341; --gold-soft: rgba(227,179,65,.14);
+  --side-bg: #010409; --side-ink: #e6edf3; --side-muted: #8b949e;
+  --serif: var(--sans);
+}
+.it-editor .section.alt { background: #0a0e14; }
+.it-editor .topbar { background: rgba(13,17,23,.9); }
+.it-editor nav a:hover { background: rgba(255,255,255,.06); }
+.it-editor nav .nav-btn, .it-editor .btn.primary, .it-editor .lang button.active { background: #238636; color: #fff; }
+.it-editor nav .nav-btn:hover, .it-editor .btn.primary:hover { background: #2ea043; }
+.it-editor .btn.ghost { border-color: #30363d; color: var(--ink); }
+.it-editor .lang { background: transparent; }
+.it-editor .tag, .it-editor .side-role, .it-editor h2, .it-editor .group, .it-editor .rd-h { font-family: var(--mono); }
+.it-editor .tag::before { content: '// '; color: var(--muted); }
+.it-editor h2 { font-weight: 700; font-size: 28px; letter-spacing: -.5px; }
+.it-editor h2::before { content: '# '; color: var(--accent); }
+.it-editor .hero h1 { font-family: var(--sans); font-weight: 700; letter-spacing: -2px; }
+.it-editor .hero h1 span[data-i18n="last"] { color: var(--accent); }
+.it-editor .stat b { font-family: var(--mono); color: var(--accent); font-weight: 700; }
+.it-editor .lead, .it-editor .card p, .it-editor .timeline li, .it-editor .pub li, .it-editor .certs td { color: #adbac7; }
+.it-editor .card:hover { border-color: #3b4552; box-shadow: none; }
+.it-editor .photo { box-shadow: 0 0 0 4px #010409, 0 0 0 5px #238636; }
+.it-editor .side-role { color: #3fb950; }
+.it-editor .side-facts li::before { background: #3fb950; border-radius: 0; }
+.it-editor .side-contacts svg { fill: #3fb950; }
+.it-editor .side .btn.primary { background: #238636; color: #fff; }
+.it-editor .code-card { background: #161b22; border: 1px solid #30363d; color: #e6edf3; box-shadow: 0 20px 50px rgba(0,0,0,.5); }
+.it-editor .cc-bar { background: #0d1117; border-bottom: 1px solid #30363d; color: #8b949e; }
+.it-editor .k { color: #ff7b72; } .it-editor .v { color: #d2a8ff; } .it-editor .p { color: #79c0ff; } .it-editor .s { color: #a5d6ff; } .it-editor .n { color: #ffa657; }
+.it-editor .chips span { background: rgba(56,139,253,.15); color: #79c0ff; font-family: var(--mono); font-size: 12px; }
+.it-editor .mini-grid i { background: #0d1117; border-color: #30363d; color: var(--ink); }
+.it-editor .intl .flag { font-family: var(--mono); }
+.it-editor .certs th { border-bottom-color: #30363d; }
+.it-editor .group { border-bottom-color: #30363d; }
+.it-editor .logo span { color: #3fb950; }
+
+/* ================= 2. Терминал ================= */
+body.it-terminal {
+  --paper: #07090c; --surface: #0e1217; --ink: #d7e3ea; --muted: #7d8a96; --line: #1c242d;
+  --accent: #39d98a; --accent-soft: rgba(57,217,138,.1); --gold: #39d98a; --gold-soft: rgba(57,217,138,.1);
+  --side-bg: #030405; --side-ink: #d7e3ea; --side-muted: #7d8a96;
+  --serif: var(--mono); --sans: 'Inter', 'Segoe UI', sans-serif;
+  background-image: linear-gradient(rgba(57,217,138,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(57,217,138,.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.it-terminal .section, .it-terminal .hero { border-color: var(--line); }
+.it-terminal .section.alt { background: rgba(14,18,23,.6); }
+.it-terminal .topbar { background: rgba(7,9,12,.9); }
+.it-terminal nav a:hover { background: rgba(57,217,138,.08); color: var(--accent); }
+.it-terminal nav .nav-btn, .it-terminal .btn.primary, .it-terminal .lang button.active { background: var(--accent); color: #04110a; }
+.it-terminal .btn.ghost { border-color: #2a3540; color: var(--ink); }
+.it-terminal .lang { background: transparent; border-color: #2a3540; }
+.it-terminal .hero h1 { font-family: var(--mono); font-weight: 700; letter-spacing: -2px; font-size: clamp(40px,5.2vw,60px); }
+.it-terminal .hero h1::after { content: '_'; color: var(--accent); animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.it-terminal .tag::before { content: '$ '; }
+.it-terminal h2 { font-family: var(--mono); font-weight: 700; font-size: 26px; }
+.it-terminal h2::before { content: '> '; color: var(--accent); }
+.it-terminal .lead, .it-terminal .card p, .it-terminal .timeline li, .it-terminal .pub li, .it-terminal .certs td { color: #a9b6c1; }
+.it-terminal .card { border-radius: 6px; }
+.it-terminal .card:hover { border-color: rgba(57,217,138,.5); box-shadow: 0 0 0 1px rgba(57,217,138,.15); }
+.it-terminal .photo { box-shadow: 0 0 0 4px #030405, 0 0 0 5px var(--accent), 0 0 30px rgba(57,217,138,.35); }
+.it-terminal .side-role { color: var(--accent); font-family: var(--mono); }
+.it-terminal .side-facts li::before { background: var(--accent); border-radius: 0; }
+.it-terminal .side-contacts svg { fill: var(--accent); }
+.it-terminal .side .btn.primary { background: var(--accent); color: #04110a; }
+.it-terminal .code-card { background: #030405; border: 1px solid rgba(57,217,138,.35); color: #d7e3ea; box-shadow: 0 0 40px rgba(57,217,138,.12); }
+.it-terminal .cc-bar { background: #0b0f13; border-bottom: 1px solid #1c242d; color: #7d8a96; }
+.it-terminal .k { color: #39d98a; } .it-terminal .v { color: #e6edf3; } .it-terminal .p { color: #7ee0b0; } .it-terminal .s { color: #f2cc60; } .it-terminal .n { color: #ff9e64; }
+.it-terminal .chips span { background: transparent; border: 1px solid rgba(57,217,138,.4); color: var(--accent); font-family: var(--mono); font-size: 12px; border-radius: 4px; }
+.it-terminal .mini-grid i { background: #07090c; border-color: #2a3540; color: var(--accent); }
+.it-terminal .group { border-bottom-color: #2a3540; font-family: var(--mono); }
+.it-terminal .stat b { color: var(--accent); }
+.it-terminal .logo { font-family: var(--mono); }
+.it-terminal .logo span { color: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .it-terminal .hero h1::after { animation: none; } }
+
+/* ================= 3. Жарық IT өнім стилі ================= */
+body.it-product {
+  --paper: #ffffff; --surface: #ffffff; --ink: #0b0f19; --muted: #5b6474; --line: #e8eaef;
+  --accent: #4f46e5; --accent-soft: #eef0ff; --gold: #4f46e5; --gold-soft: #eef0ff;
+  --side-bg: #0b0f19; --side-ink: #f3f4f8; --side-muted: #9aa3b5;
+  --serif: var(--sans);
+}
+.it-product .hero { background:
+  radial-gradient(520px 320px at 85% 20%, rgba(79,70,229,.14), transparent 70%),
+  radial-gradient(420px 260px at 60% 90%, rgba(6,182,212,.12), transparent 70%); }
+.it-product .section.alt { background: #f7f8fb; }
+.it-product .topbar { background: rgba(255,255,255,.85); }
+.it-product nav .nav-btn, .it-product .btn.primary, .it-product .lang button.active { background: var(--ink); color: #fff; }
+.it-product .btn.primary:hover { background: var(--accent); }
+.it-product .btn { border-radius: 999px; }
+.it-product .hero h1 { font-weight: 800; letter-spacing: -2.5px; }
+.it-product .hero h1 span[data-i18n="last"] { background: linear-gradient(90deg, #4f46e5, #06b6d4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.it-product h2 { font-weight: 800; letter-spacing: -1px; }
+.it-product .tag { color: var(--accent); font-family: var(--mono); letter-spacing: .5px; text-transform: none; font-size: 13px; background: var(--accent-soft); display: inline-block; padding: 4px 10px; border-radius: 999px; }
+.it-product .card { border-radius: 16px; }
+.it-product .card:hover { box-shadow: 0 12px 40px rgba(15,23,42,.08); }
+.it-product .stat b { font-weight: 800; letter-spacing: -1px; }
+.it-product .photo { box-shadow: 0 0 0 4px #0b0f19, 0 0 0 6px #4f46e5; }
+.it-product .side-role { color: #a5b4fc; }
+.it-product .side-facts li::before { background: #818cf8; }
+.it-product .side-contacts svg { fill: #818cf8; }
+.it-product .side .btn.primary { background: #4f46e5; color: #fff; }
+.it-product .code-card { background: #0b0f19; color: #e5e7eb; box-shadow: 0 30px 60px rgba(15,23,42,.25); }
+.it-product .cc-bar { background: #111827; color: #9ca3af; }
+.it-product .k { color: #c084fc; } .it-product .v { color: #f9fafb; } .it-product .p { color: #67e8f9; } .it-product .s { color: #86efac; } .it-product .n { color: #fbbf24; }
+.it-product .group { border-bottom-color: var(--ink); font-family: var(--mono); text-transform: none; letter-spacing: 0; }
+.it-product .logo span { color: var(--accent); }
+.it-product .logo { font-family: var(--sans); font-weight: 800; }
+
+/* Сол жақ панельдегі атқа белгі қойылмайды */
+.it-editor .side h2::before, .it-terminal .side h2::before { content: none; }
+.it-editor .side h2, .it-terminal .side h2 { font-family: var(--sans); letter-spacing: -.3px; font-size: 22px; }
